@@ -193,9 +193,11 @@
     "a25506f2b78045d089b25de71af308a8": {
       "slug": "tarja-turunen-su-concierto-de-navidad-en-el-teatro-coliseo-su-admiracion-por-piazzoll-a25506f2",
       "container": "17925207078303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:51:50.679741+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18111714716353803",
+      "published_at": "2026-12-01T17:51:57.920914+00:00"
     }
   },
   "cargas_extraordinarias": {
