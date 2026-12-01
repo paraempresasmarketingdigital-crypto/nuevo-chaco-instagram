@@ -234,6 +234,13 @@
       "template": "photo",
       "media_id": "17914665480309266",
       "published_at": "2026-12-01T17:52:57.585970+00:00"
+    },
+    "0f65ad9331804b9bbd33f81041368345": {
+      "slug": "llega-un-brusco-descenso-de-temperaturas-a-buenos-aires-y-una-minima-de-9-grados-a-pr-0f65ad93",
+      "container": "17925207753303819",
+      "status": "pending",
+      "attempt_at": "2026-12-01T17:53:04.160193+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
