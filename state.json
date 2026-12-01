@@ -292,9 +292,11 @@
     "b0d36d2863504bcb8d5628a6683d0146": {
       "slug": "milei-ya-prepara-la-lapicera-para-volver-a-vetar-el-financiamiento-universitario-b0d36d28",
       "container": "17925208509303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:54:36.195324+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17970209604212822",
+      "published_at": "2026-12-01T17:54:41.301183+00:00"
     }
   },
   "cargas_extraordinarias": {
