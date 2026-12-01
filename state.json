@@ -319,9 +319,11 @@
     "423c0a555a7b46428fad1d82ee8c0c4e": {
       "slug": "fallecio-en-el-hospital-4-de-junio-una-mujer-que-habia-sufrido-gravisimas-quemaduras--423c0a55",
       "container": "17925241419303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T22:48:32.553458+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18292242763291683",
+      "published_at": "2026-12-01T22:48:37.111082+00:00"
     }
   },
   "cargas_extraordinarias": {
