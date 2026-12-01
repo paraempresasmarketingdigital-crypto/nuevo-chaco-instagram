@@ -184,9 +184,11 @@
     "8e755de5f2214a9d80cc640e6727ab22": {
       "slug": "el-reclamo-de-pochettino-en-medio-de-la-crisis-de-manchester-united-echaron-a-su-dire-8e755de5",
       "container": "17925207018303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:51:35.265481+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18353292202253215",
+      "published_at": "2026-12-01T17:51:40.687447+00:00"
     }
   },
   "cargas_extraordinarias": {
