@@ -211,9 +211,11 @@
     "02e6787b098343d4bc699aa23b2fec8c": {
       "slug": "se-aproxima-un-frente-frio-que-traera-tormentas-electricas-rafagas-de-hasta-50-km-h-y-02e6787b",
       "container": "17925207441303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:52:23.851047+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18474377602190289",
+      "published_at": "2026-12-01T17:52:29.216923+00:00"
     }
   },
   "cargas_extraordinarias": {
