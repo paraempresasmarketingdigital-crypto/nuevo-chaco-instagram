@@ -13,9 +13,11 @@
     "b1d2fd802d7848959c1626b283f0a225": {
       "slug": "migue-granados-anuncio-el-final-de-su-ciclo-en-olga-sone-que-volaba-vamos-a-cumplir-c-b1d2fd80",
       "container": "17925185751303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T16:01:47.220058+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17891417466688423",
+      "published_at": "2026-12-01T16:01:52.095927+00:00"
     }
   }
 }
