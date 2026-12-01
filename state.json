@@ -4,9 +4,11 @@
     "f7b070bb694944b09f9f002dffd1fb48": {
       "slug": "grabaron-en-video-los-intentos-desesperados-para-reanimar-a-diego-maradona-f7b070bb",
       "container": "17925185697303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T16:01:34.187840+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18601699132068905",
+      "published_at": "2026-12-01T16:01:39.268852+00:00"
     }
   }
 }
