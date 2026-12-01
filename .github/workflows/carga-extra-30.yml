@@ -1,0 +1,105 @@
+name: Carga extraordinaria - Nuevo Chaco
+
+on:
+  workflow_dispatch:
+    inputs:
+      cantidad:
+        description: 'Cantidad máxima de noticias adicionales'
+        type: choice
+        required: true
+        default: '30'
+        options: ['5', '10', '15', '20', '25', '30']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nuevo-chaco-instagram
+  cancel-in-progress: false
+
+jobs:
+  carga:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar dependencias y comprobar plantillas
+        run: |
+          python -m pip install -r requirements.txt
+          mkdir -p fonts
+          curl -fLsS --max-time 30 'https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf' -o fonts/Montserrat.ttf || { rm -f fonts/Montserrat.ttf; sudo apt-get update -qq && sudo apt-get install -y fonts-lato; }
+          git config user.name 'Nuevo Chaco Instagram'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m unittest discover -s tests -v
+      - name: Publicar noticias adicionales
+        env:
+          CANTIDAD: ${{ inputs.cantidad }}
+          IG_ENABLED: ${{ vars.IG_ENABLED }}
+          IG_BRANCH: ${{ github.event.repository.default_branch }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_ID: ${{ secrets.META_IG_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v25.0' }}
+        run: |
+          python - <<'PY'
+          import instagram as ig
+          import json, os, re
+          from datetime import timedelta
+
+          requested = int(os.environ['CANTIDAD'])
+          if requested not in (5, 10, 15, 20, 25, 30):
+              raise ValueError('Cantidad no permitida')
+          if os.getenv('IG_ENABLED') != 'true':
+              raise RuntimeError('Publicacion deshabilitada')
+          if not os.getenv('META_PAGE_TOKEN') or not re.fullmatch(r'\d+', os.getenv('META_IG_ID','')):
+              raise RuntimeError('Faltan credenciales de Meta')
+          state = json.loads(ig.STATE.read_text(encoding='utf-8'))
+          if not state.get('start_at'):
+              raise RuntimeError('Publicador habitual no inicializado')
+
+          arr = ig.articles()
+          cutoff = ig.now() - timedelta(hours=ig.CFG['max_age_hours'])
+          eligible = {ig.ident(a): a for a in arr if ig.parse_date(a.get('publishedAt')) >= cutoff}
+          day_cutoff = ig.now() - timedelta(hours=24)
+          recent = sum(ig.parse_date(p.get('published_at') or p.get('attempt_at')) > day_cutoff for p in state['posts'].values())
+          remaining = max(0, int(ig.CFG['max_per_24h']) - recent)
+          run_id = os.environ['GITHUB_RUN_ID']
+          plans = state.setdefault('cargas_extraordinarias', {})
+          plan = plans.get(run_id)
+          if plan is None:
+              pending = [a for k, a in eligible.items() if k not in state['posts']]
+              pending.sort(key=lambda a: ig.parse_date(a.get('publishedAt')), reverse=True)
+              selected = pending[:min(requested, remaining)]
+              plan = {'requested': requested, 'created_at': ig.stamp(), 'ids': [ig.ident(a) for a in reversed(selected)]}
+              plans[run_id] = plan
+              ig.persist(state)
+          print(f'Solicitadas: {plan["requested"]}; seleccionadas: {len(plan["ids"])}; cuota disponible: {remaining}')
+
+          try:
+              for key in plan['ids']:
+                  if key in state['posts']:
+                      continue
+                  a = eligible.get(key)
+                  if a is None:
+                      print('Noticia retirada o vencida:', key)
+                      continue
+                  # Usa el mismo control de cuota que el publicador habitual.
+                  # Solo para esta seleccion permite noticias previas a la activacion.
+                  if not ig.select([a], dict(state, start_at=None), 1):
+                      print('Cuota agotada o noticia vencida; se detiene la carga.')
+                      break
+                  ig.send(a, state)
+                  if state['posts'].get(key, {}).get('status') != 'published':
+                      print('Publicacion no confirmada; se detiene para evitar reintentos inciertos.')
+                      break
+          finally:
+              done = sum(state['posts'].get(k, {}).get('status') == 'published' for k in plan['ids'])
+              report = f'Carga extraordinaria: {done}/{plan["requested"]} confirmadas por Meta; {len(plan["ids"])} seleccionadas.'
+              print(report)
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+                  f.write('## Resultado de la carga extraordinaria\n\n' + report + '\n')
+          PY
