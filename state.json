@@ -58,9 +58,11 @@
     "fbb69f6e1c3647af98ee4262dcc04433": {
       "slug": "los-caminos-de-margarita-una-historia-de-memoria-que-derriba-las-barreras-de-la-disca-fbb69f6e",
       "container": "17925205356303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:47:58.092478+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18355546168265217",
+      "published_at": "2026-12-01T17:48:02.870295+00:00"
     }
   },
   "cargas_extraordinarias": {
