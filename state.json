@@ -49,9 +49,11 @@
     "7d5c70ca7b37464f970fc73196ad3158": {
       "slug": "nbch24-una-nueva-experiencia-para-operar-y-hacer-rendir-el-dinero-7d5c70ca",
       "container": "17925205290303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:47:43.535472+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18142406785651034",
+      "published_at": "2026-12-01T17:47:48.613633+00:00"
     }
   },
   "cargas_extraordinarias": {
