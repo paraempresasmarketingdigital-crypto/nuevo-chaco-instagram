@@ -229,9 +229,11 @@
     "85893efe4bb94c2b887ee2273e3aa98d": {
       "slug": "daniel-lopez-rosetti-como-relajarse-despues-de-un-dia-intenso-de-trabajo-85893efe",
       "container": "17925207534303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:52:52.873747+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17914665480309266",
+      "published_at": "2026-12-01T17:52:57.585970+00:00"
     }
   },
   "cargas_extraordinarias": {
