@@ -1,0 +1,12 @@
+{
+  "portal": "https://nuevochacodiariodigital.pages.dev",
+  "instagram": "",
+  "name": "Nuevo Chaco",
+  "tagline": "Tenemos que hablar",
+  "notice": "Leé la cobertura completa en nuestro portal.",
+  "max_per_run": 3,
+  "max_per_24h": 60,
+  "max_age_hours": 72,
+  "sensitive_slugs": [],
+  "excluded_slugs": []
+}
