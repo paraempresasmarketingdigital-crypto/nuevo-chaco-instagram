@@ -310,9 +310,11 @@
     "49ea3ada1d9946389c89793c63332359": {
       "slug": "catamarca-recibe-la-61-sesion-plenaria-del-parlamento-del-norte-grande-49ea3ada",
       "container": "17925241383303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T22:48:18.633151+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18146153794715970",
+      "published_at": "2026-12-01T22:48:23.536699+00:00"
     }
   },
   "cargas_extraordinarias": {
