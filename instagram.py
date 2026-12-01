@@ -100,27 +100,40 @@ def render(a,path,photo=None):
             sy=y+20; d.rectangle((60,sy,66,min(1252,sy+110)),fill=red)
             block(d,sub,89,sy,925,1255-sy,40,25,ink,False,5)
     else:
-        im=Image.new('RGB',(W,H),navy); d=ImageDraw.Draw(im)
-        # Fondo editorial azul, con trama punteada y remates originales.
-        reference=Image.open(ROOT/'assets/references/sin-foto.png').convert('RGB').resize((W,H),Image.Resampling.LANCZOS)
-        for y in range(290,1055):
-            d.line((0,y,W,y),fill=reference.getpixel((5,y)))
-        for y in range(290,650,17):
-            for x in range(640,1060,17):
-                if abs(x-860)<(y-210)*0.50 and y<650-abs(x-865)*0.20:
-                    d.ellipse((x,y,x+5,y+5),fill='#165395')
-        im.paste(Image.open(ROOT/'assets/text-header.png'),(0,0)); im.paste(Image.open(ROOT/'assets/text-footer.png'),(0,1055))
+        # Placa editorial blanca: conserva los mismos encabezado y pie aprobados.
+        im=Image.new('RGB',(W,H),'#ffffff')
+        im.paste(Image.open(ROOT/'assets/photo-header.png'),(0,0))
+        im.paste(Image.open(ROOT/'assets/photo-footer.png'),(0,1276))
         d=ImageDraw.Draw(im)
-        f=font(42,True)
-        while d.textlength(cat,font=f)>800 and f.size>22: f=font(f.size-1,True)
-        tag=min(950,max(490,int(d.textlength(cat,font=f))+140))
-        d.polygon([(88,314),(tag,314),(tag-44,398),(50,398)],fill='#ff0018')
-        d.polygon([(88,314),(106,314),(66,398),(50,398)],fill='white')
-        d.text((140,334),cat,font=f,fill='white',anchor='lt')
-        y=block(d,title,60,453,960,335,98,48,WHITE,True,6)
-        if sub:
-            sy=y+35; d.rectangle((65,sy,78,min(1040,sy+180)),fill='#ff0018')
-            block(d,sub,110,sy,890,1045-sy,50,28,WHITE,False,5)
+        # Ajustar el titular y la bajada a su espacio y centrar el conjunto.
+        def fit_text(text,width,height,start,minimum,bold,max_lines):
+            for size in range(start,minimum-1,-1):
+                f=font(size,bold); ll=lines(d,text,f,width); step=int(size*1.19)
+                if len(ll)<=max_lines and len(ll)*step<=height: break
+            capacity=max(1,min(max_lines,height//step))
+            if len(ll)>capacity:
+                ll=ll[:capacity]; last=ll[-1]
+                while last and d.textlength(last+'…',font=f)>width: last=last[:-1]
+                ll[-1]=last.rstrip()+'…'
+            return f,ll,step
+        tf,tl,ts=fit_text(title,944,540 if sub else 740,100,45,True,10 if sub else 13)
+        sf,sl,ss=fit_text(sub,910,260,48,26,False,8) if sub else (None,[],0)
+        total=76+52+len(tl)*ts+(42+len(sl)*ss if sl else 0)
+        top=205+max(0,(1030-total)//2)
+        f=font(35,True)
+        while d.textlength(cat,font=f)>780 and f.size>20: f=font(f.size-1,True)
+        tag=min(940,max(430,int(d.textlength(cat,font=f))+110))
+        d.polygon([(58,top),(tag+45,top),(tag,top+76),(16,top+76)],fill=red)
+        d.polygon([(tag+45,top),(tag+59,top),(tag+14,top+76),(tag,top+76)],fill='white')
+        d.text((65,top+21),cat,font=f,fill='white',anchor='lt')
+        y=top+128
+        for line in tl:
+            d.text((60,y),line,font=tf,fill=navy,anchor='lt'); y+=ts
+        if sl:
+            sy=y+42
+            d.rectangle((60,sy,68,sy+len(sl)*ss-6),fill=red)
+            for line in sl:
+                d.text((90,sy),line,font=sf,fill=ink,anchor='lt'); sy+=ss
     path.parent.mkdir(parents=True,exist_ok=True); im.save(path,'JPEG',quality=92,optimize=True,subsampling=0)
     assert path.stat().st_size<8*1024*1024
 
