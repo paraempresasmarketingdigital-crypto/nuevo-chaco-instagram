@@ -148,9 +148,11 @@
     "ca2f5b0585c04e718f458440b00661f6": {
       "slug": "el-paseo-de-artesanos-invita-a-vivir-tres-domingos-de-feria-musica-y-espiritu-naviden-ca2f5b05",
       "container": "17925206541303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:50:39.133015+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18086898185370474",
+      "published_at": "2026-12-01T17:50:44.550303+00:00"
     }
   },
   "cargas_extraordinarias": {
