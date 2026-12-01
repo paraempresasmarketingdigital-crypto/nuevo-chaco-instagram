@@ -67,9 +67,11 @@
     "347eb05ed9034d93af2b315c3f1d1852": {
       "slug": "paro-de-48-horas-en-el-santander-atencion-restringida-en-el-chaco-y-amenaza-de-profun-347eb05e",
       "container": "17925205419303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-01T17:48:14.267365+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18142309921639237",
+      "published_at": "2026-12-01T17:48:19.482009+00:00"
     }
   },
   "cargas_extraordinarias": {
