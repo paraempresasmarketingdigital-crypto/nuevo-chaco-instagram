@@ -490,9 +490,11 @@
     "3889123e01704b7db727abcb4f2662d0": {
       "slug": "quien-es-irene-montero-su-tristisima-historia-politica-3889123e",
       "container": "17925382233303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T15:53:39.543328+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17887599879523099",
+      "published_at": "2026-12-02T15:53:44.808041+00:00"
     }
   },
   "cargas_extraordinarias": {
