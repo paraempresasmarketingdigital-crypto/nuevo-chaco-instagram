@@ -364,9 +364,11 @@
     "3a1dc5451bdd4ab2ad4d26c6eec2cf29": {
       "slug": "la-unne-proyecta-iniciar-en-2027-el-doctorado-en-ciencia-y-tecnologia-3a1dc545",
       "container": "17925270750303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T03:27:22.878482+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17970710637226789",
+      "published_at": "2026-12-02T03:27:27.591768+00:00"
     }
   },
   "cargas_extraordinarias": {
