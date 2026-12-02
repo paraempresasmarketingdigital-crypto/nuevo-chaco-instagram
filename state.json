@@ -427,8 +427,8 @@
     "7382dcc3bb5e4ae88f7bcff0f7123acf": {
       "slug": "vencimientos-de-titulos-publicos-provinciales-presentaron-un-alza-del-17-0-interanual-7382dcc3",
       "container": "17925305169303819",
-      "status": "pending",
-      "attempt_at": "2026-12-02T08:30:51.347175+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-02T08:30:53.006224+00:00",
       "template": "photo"
     }
   },
