@@ -418,9 +418,11 @@
     "ddc1aa39d03849d7a219648f97e0a258": {
       "slug": "caso-ueno-bank-detienen-a-la-esposa-el-expresidente-pena-e-incautan-su-telefono-celul-ddc1aa39",
       "container": "17925305103303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T08:30:38.963227+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18027874394943067",
+      "published_at": "2026-12-02T08:30:43.552356+00:00"
     }
   },
   "cargas_extraordinarias": {
