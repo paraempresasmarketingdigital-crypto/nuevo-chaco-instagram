@@ -463,8 +463,8 @@
     "563a0712dbbd4e42b77bcf4f258e06b3": {
       "slug": "ravier-admitio-cortes-de-luz-y-costo-del-ajuste-es-dificil-garantizar-servicios-esenc-563a0712",
       "container": "17925350160303819",
-      "status": "pending",
-      "attempt_at": "2026-12-02T13:15:11.912973+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-02T13:15:13.605979+00:00",
       "template": "photo"
     }
   },
