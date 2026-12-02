@@ -517,9 +517,11 @@
     "afd77431674a48f0b03f799787182e74": {
       "slug": "america-es-hoy-el-faro-de-la-cultura-occidental-afd77431",
       "container": "17925403461303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T17:58:17.639029+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18195207964406842",
+      "published_at": "2026-12-02T17:58:22.766516+00:00"
     }
   },
   "cargas_extraordinarias": {
