@@ -355,9 +355,11 @@
     "a967d4334a1e431b815fd6f48cdaf9ba": {
       "slug": "la-afa-oficializo-el-estadio-que-sera-sede-de-argentina-para-el-mundial-2030-a967d433",
       "container": "17925270705303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T03:27:08.781836+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135822808809043",
+      "published_at": "2026-12-02T03:27:13.366792+00:00"
     }
   },
   "cargas_extraordinarias": {
