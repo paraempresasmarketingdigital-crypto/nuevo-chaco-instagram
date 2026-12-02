@@ -445,9 +445,11 @@
     "d07ec520a3904a2bb07e17f39e30aa7c": {
       "slug": "chaco-impulsa-el-walking-football-50-para-promover-la-salud-y-la-vida-activa-a-traves-d07ec520",
       "container": "17925324054303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T11:00:44.615131+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135464611772083",
+      "published_at": "2026-12-02T11:00:50.792522+00:00"
     }
   },
   "cargas_extraordinarias": {
