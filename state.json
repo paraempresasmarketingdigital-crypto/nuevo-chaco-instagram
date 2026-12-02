@@ -544,9 +544,11 @@
     "57f56d2691f84715889d7c7a25544b59": {
       "slug": "conversaciones-con-murray-rothbard-que-significa-realmente-ser-dueno-de-algo-57f56d26",
       "container": "17925421398303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T19:59:13.077784+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18226080424350635",
+      "published_at": "2026-12-02T19:59:20.243825+00:00"
     }
   },
   "cargas_extraordinarias": {
