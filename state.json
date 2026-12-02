@@ -508,9 +508,11 @@
     "1a6afff9f881492489658befefb610c5": {
       "slug": "y-sin-embargo-hay-un-nino-eppur-si-muove-y-sin-embargo-se-mueve-1a6afff9",
       "container": "17925382293303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T15:54:09.867804+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18117646883466092",
+      "published_at": "2026-12-02T15:54:14.186775+00:00"
     }
   },
   "cargas_extraordinarias": {
