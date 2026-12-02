@@ -346,9 +346,11 @@
     "46fd36ac25a542d883788ae3daa5ede4": {
       "slug": "mal-inicio-de-mes-financiero-riesgo-pais-supera-los-1-000-puntos-y-adrs-ceden-hasta-7-46fd36ac",
       "container": "17925252126303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T00:47:08.997492+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18156835435530642",
+      "published_at": "2026-12-02T00:47:14.341669+00:00"
     }
   },
   "cargas_extraordinarias": {
