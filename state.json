@@ -337,9 +337,11 @@
     "5a5e80c45c7348ceafb65871a8dac282": {
       "slug": "la-corte-suprema-de-brasil-confirmo-las-restricciones-contra-flavio-bolsonaro-y-le-or-5a5e80c4",
       "container": "17925252096303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T00:46:52.516613+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17974007435962316",
+      "published_at": "2026-12-02T00:46:57.442725+00:00"
     }
   },
   "cargas_extraordinarias": {
