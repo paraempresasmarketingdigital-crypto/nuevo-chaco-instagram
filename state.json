@@ -382,9 +382,11 @@
     "97523240e59547dfb2e63df85e30e387": {
       "slug": "fentanilo-contaminado-la-camara-federal-de-la-plata-confirmo-13-procesamientos-97523240",
       "container": "17925287685303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T05:49:04.424178+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17927807907445306",
+      "published_at": "2026-12-02T05:49:10.203932+00:00"
     }
   },
   "cargas_extraordinarias": {
