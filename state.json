@@ -436,9 +436,11 @@
     "c91edb0bf7ec4a928436a42f884c1b25": {
       "slug": "pullaro-oficializo-el-desdoblamiento-electoral-en-santa-fe-paso-en-abril-y-generales--c91edb0b",
       "container": "17925324006303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T11:00:30.006684+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18278057299310018",
+      "published_at": "2026-12-02T11:00:35.018221+00:00"
     }
   },
   "cargas_extraordinarias": {
