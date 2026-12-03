@@ -702,6 +702,13 @@
       "template": "photo",
       "media_id": "17938058316146612",
       "published_at": "2026-12-03T07:31:58.218399+00:00"
+    },
+    "2202326e663742bdb3396ec2320ca1b4": {
+      "slug": "rating-cuanto-midio-la-gala-de-eliminacion-de-masterchef-celebrity-2202326e",
+      "container": "17925520032303819",
+      "status": "pending",
+      "attempt_at": "2026-12-03T10:21:47.839411+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
