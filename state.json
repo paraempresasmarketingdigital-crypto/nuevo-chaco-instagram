@@ -778,9 +778,11 @@
     "e1289fc0cc7040eea3e5aa3e61fae565": {
       "slug": "el-fenomeno-de-las-motos-por-que-es-uno-de-los-pocos-mercados-que-se-expande-en-un-co-e1289fc0",
       "container": "17925567735303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T15:36:30.548493+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18125981545899118",
+      "published_at": "2026-12-03T15:36:35.273322+00:00"
     }
   },
   "cargas_extraordinarias": {
