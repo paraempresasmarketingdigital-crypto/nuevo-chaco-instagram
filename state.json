@@ -715,9 +715,11 @@
     "00403798888741d38ea7379da4e09251": {
       "slug": "causa-oil-un-paso-adelante-pero-lejos-de-la-verdad-completa-00403798",
       "container": "17925520092303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T10:22:04.513983+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17998385741847803",
+      "published_at": "2026-12-03T10:22:09.016541+00:00"
     }
   },
   "cargas_extraordinarias": {
