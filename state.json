@@ -877,9 +877,11 @@
     "25bf17a5e17c4ad190d7bf20b17ce0aa": {
       "slug": "suba-del-riesgo-pais-hunde-las-acciones-de-los-bancos-golpeados-por-bonos-que-les-imp-25bf17a5",
       "container": "17925629640303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T23:22:24.668272+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136358872826661",
+      "published_at": "2026-12-03T23:22:28.631314+00:00"
     }
   },
   "cargas_extraordinarias": {
