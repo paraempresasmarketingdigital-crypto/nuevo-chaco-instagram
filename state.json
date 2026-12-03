@@ -760,9 +760,11 @@
     "e8927b1858c148daa3dd59dba3f8bd74": {
       "slug": "en-todo-el-pais-hay-solo-29-inscriptos-para-adoptar-chicos-de-mas-de-10-anos-e8927b18",
       "container": "17925567669303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T15:36:00.228139+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18111387989250951",
+      "published_at": "2026-12-03T15:36:05.211509+00:00"
     }
   },
   "cargas_extraordinarias": {
