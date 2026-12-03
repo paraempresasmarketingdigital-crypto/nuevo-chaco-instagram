@@ -643,9 +643,11 @@
     "20dd02733a364a568106028bdaca422b": {
       "slug": "tyrese-maxey-y-lebron-james-ayudan-a-los-76ers-a-remontar-y-vencer-por-103-97-a-los-g-20dd0273",
       "container": "17925456684303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T02:27:50.057149+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18099547262676933",
+      "published_at": "2026-12-03T02:27:55.200397+00:00"
     }
   },
   "cargas_extraordinarias": {
