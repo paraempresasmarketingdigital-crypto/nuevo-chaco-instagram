@@ -598,9 +598,11 @@
     "8543d6be29bf491d90bcb4096ac2a543": {
       "slug": "zdero-quedo-entre-los-10-gobernadores-con-mejor-imagen-positiva-del-pais-8543d6be",
       "container": "17925443595303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T23:59:58.851581+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18119744213012239",
+      "published_at": "2026-12-03T00:00:04.289900+00:00"
     }
   },
   "cargas_extraordinarias": {
