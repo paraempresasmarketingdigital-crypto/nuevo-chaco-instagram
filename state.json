@@ -616,9 +616,11 @@
     "28978e9afc0a49f1b06573d9ea227d2b": {
       "slug": "clima-hoy-en-maracay-venezuela-el-pronostico-del-tiempo-para-este-miercoles-2-diciemb-28978e9a",
       "container": "17925443670303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T00:00:31.345295+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18140997868711225",
+      "published_at": "2026-12-03T00:00:37.163572+00:00"
     }
   },
   "cargas_extraordinarias": {
