@@ -850,9 +850,11 @@
     "bb720dcebd4345ea856e8e556e0b150c": {
       "slug": "oficialismo-y-oposicion-buscan-consensos-y-discuten-cuando-llevar-el-presupuesto-al-r-bb720dce",
       "container": "17925620175303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T21:36:21.577855+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135993229796745",
+      "published_at": "2026-12-03T21:36:25.270835+00:00"
     }
   },
   "cargas_extraordinarias": {
