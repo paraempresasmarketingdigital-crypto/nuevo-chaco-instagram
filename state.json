@@ -751,9 +751,11 @@
     "2f7eaa68825a4f36984c75ddc8847eac": {
       "slug": "cartas-de-lectores-traslados-el-barro-la-politica-no-es-normal-2f7eaa68",
       "container": "17925541380303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T12:58:19.749493+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "media_id": "18095580401228774",
+      "published_at": "2026-12-03T12:58:25.140304+00:00"
     }
   },
   "cargas_extraordinarias": {
