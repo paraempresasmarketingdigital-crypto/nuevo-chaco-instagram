@@ -864,6 +864,13 @@
       "template": "photo",
       "media_id": "18128676943713385",
       "published_at": "2026-12-03T21:36:41.172947+00:00"
+    },
+    "eba0f3c00f1c499d92b2653351dd9f59": {
+      "slug": "elecciones-2027-el-60-prefiere-la-boleta-unica-de-papel-eba0f3c0",
+      "container": "17925629610303819",
+      "status": "pending",
+      "attempt_at": "2026-12-03T23:22:06.664350+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
