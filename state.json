@@ -787,8 +787,8 @@
     "96ffa5ccbb1c4c42aad7195ed38ac5d3": {
       "slug": "en-vivo-clima-cdmx-y-resto-de-mexico-hoy-martes-1-de-diciembre-frente-frio-10-se-apro-96ffa5cc",
       "container": "17925586845303819",
-      "status": "pending",
-      "attempt_at": "2026-12-03T17:40:21.993552+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-03T17:40:23.585718+00:00",
       "template": "photo"
     }
   },
