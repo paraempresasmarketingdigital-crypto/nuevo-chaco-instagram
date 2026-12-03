@@ -697,9 +697,11 @@
     "e193f4ab8b874c2d9d9057da3e4cc5ae": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-av-e193f4ab",
       "container": "17925495909303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T07:31:52.871479+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17938058316146612",
+      "published_at": "2026-12-03T07:31:58.218399+00:00"
     }
   },
   "cargas_extraordinarias": {
