@@ -679,9 +679,11 @@
     "93896509dcf0440bad1fb11eb198f8e4": {
       "slug": "clima-hoy-en-montevideo-uruguay-el-pronostico-del-tiempo-para-este-miercoles-2-diciem-93896509",
       "container": "17925495849303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T07:31:19.932751+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17990642106085466",
+      "published_at": "2026-12-03T07:31:25.530371+00:00"
     }
   },
   "cargas_extraordinarias": {
