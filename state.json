@@ -652,9 +652,11 @@
     "2a4a35ccba304213af73ba14ceecc0f0": {
       "slug": "clima-hoy-en-ciudad-guayana-venezuela-el-pronostico-del-tiempo-para-este-miercoles-2--2a4a35cc",
       "container": "17925478512303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T04:52:22.911370+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17899823949682057",
+      "published_at": "2026-12-03T04:52:27.262826+00:00"
     }
   },
   "cargas_extraordinarias": {
