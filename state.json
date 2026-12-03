@@ -769,9 +769,11 @@
     "b6ade8d6e9c04174afedf2f4c460ab2d": {
       "slug": "caminos-cruzados-kicillof-desembarca-con-su-armado-en-santa-fe-mientras-pullaro-se-ve-b6ade8d6",
       "container": "17925567705303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T15:36:16.314327+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18085140335741764",
+      "published_at": "2026-12-03T15:36:21.124304+00:00"
     }
   },
   "cargas_extraordinarias": {
