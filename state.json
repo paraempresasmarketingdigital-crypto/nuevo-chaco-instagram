@@ -859,9 +859,11 @@
     "c9873780ed954a8d92b1a6ca356db92b": {
       "slug": "la-recaudacion-de-noviembre-registro-una-leve-caida-real-c9873780",
       "container": "17925620229303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T21:36:36.267372+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18128676943713385",
+      "published_at": "2026-12-03T21:36:41.172947+00:00"
     }
   },
   "cargas_extraordinarias": {
