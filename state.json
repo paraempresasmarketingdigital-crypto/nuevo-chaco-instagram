@@ -805,9 +805,11 @@
     "8aae13d78b2a4b2dad49919f0bdc8ddc": {
       "slug": "nadie-se-merece-el-odio-las-frases-del-decano-de-famaf-tras-el-cruce-con-una-madre-en-8aae13d7",
       "container": "17925586902303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T17:40:50.505930+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18157540456530377",
+      "published_at": "2026-12-03T17:40:55.165403+00:00"
     }
   },
   "cargas_extraordinarias": {
