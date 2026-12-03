@@ -733,9 +733,11 @@
     "885d936c92cc45bc86fd0d09780577c8": {
       "slug": "reforma-electoral-liberales-o-republicanos-885d936c",
       "container": "17925541293303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T12:57:50.888151+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18242959150317605",
+      "published_at": "2026-12-03T12:57:56.536988+00:00"
     }
   },
   "cargas_extraordinarias": {
