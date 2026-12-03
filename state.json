@@ -670,9 +670,11 @@
     "35bc206be95f498abe8b7edd45fcc30a": {
       "slug": "clima-hoy-en-caracas-venezuela-el-pronostico-del-tiempo-para-este-miercoles-2-diciemb-35bc206b",
       "container": "17925478599303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T04:52:51.171493+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17934021216425157",
+      "published_at": "2026-12-03T04:52:55.173447+00:00"
     }
   },
   "cargas_extraordinarias": {
