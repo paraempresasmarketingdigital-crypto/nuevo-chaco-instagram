@@ -625,8 +625,8 @@
     "a91ba3d83cf547debb25a065863540cb": {
       "slug": "clima-hoy-en-valencia-carabobo-venezuela-el-pronostico-del-tiempo-para-este-miercoles-a91ba3d8",
       "container": "17925456597303819",
-      "status": "pending",
-      "attempt_at": "2026-12-03T02:27:16.689908+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-03T02:27:18.441550+00:00",
       "template": "photo"
     }
   },
