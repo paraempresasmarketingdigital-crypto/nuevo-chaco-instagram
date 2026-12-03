@@ -607,8 +607,8 @@
     "d28c6b8897c4470889a81f96d050c6b1": {
       "slug": "clima-hoy-en-punta-lara-buenos-aires-el-pronostico-del-tiempo-para-este-miercoles-2-d-d28c6b88",
       "container": "17925443619303819",
-      "status": "pending",
-      "attempt_at": "2026-12-03T00:00:13.305915+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-03T00:00:15.313274+00:00",
       "template": "photo"
     }
   },
