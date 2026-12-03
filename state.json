@@ -742,9 +742,11 @@
     "eb5ff632e4624b509b137dd83480ba5c": {
       "slug": "en-ee-uu-un-camino-rispido-hacia-2028-eb5ff632",
       "container": "17925541326303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T12:58:05.932771+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17878640922649868",
+      "published_at": "2026-12-03T12:58:10.627321+00:00"
     }
   },
   "cargas_extraordinarias": {
