@@ -634,8 +634,8 @@
     "7a75b26bc48040ea8102031ab3513541": {
       "slug": "clima-hoy-en-maracaibo-venezuela-el-pronostico-del-tiempo-para-este-miercoles-2-dicie-7a75b26b",
       "container": "17925456645303819",
-      "status": "pending",
-      "attempt_at": "2026-12-03T02:27:32.965536+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-03T02:27:34.814371+00:00",
       "template": "photo"
     }
   },
