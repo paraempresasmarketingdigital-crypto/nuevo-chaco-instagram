@@ -917,6 +917,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-04T06:08:10.300435+00:00",
       "template": "photo"
+    },
+    "584997d18bf14ce1b26f655217312ad4": {
+      "slug": "mercado-libre-obtuvo-la-licencia-bancaria-para-operar-como-banco-digital-en-la-argent-584997d1",
+      "container": "17925678246303819",
+      "status": "pending",
+      "attempt_at": "2026-12-04T07:28:23.688455+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
