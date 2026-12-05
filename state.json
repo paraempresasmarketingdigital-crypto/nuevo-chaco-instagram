@@ -1169,6 +1169,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-05T22:51:56.718998+00:00",
       "template": "photo"
+    },
+    "625d42d5200c4ce6b9b8de99218b90af": {
+      "slug": "la-unne-invita-al-acto-de-entrega-de-legajos-de-estudiantes-y-trabajadores-victimas-d-625d42d5",
+      "container": "17926007415303819",
+      "status": "pending",
+      "attempt_at": "2026-12-05T23:50:17.972448+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
