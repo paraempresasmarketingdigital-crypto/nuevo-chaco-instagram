@@ -1134,6 +1134,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-05T17:53:21.213831+00:00",
       "template": "photo"
+    },
+    "1c6d2688cef4470096d8d5fa48d0aa0f": {
+      "slug": "el-indio-lucio-rojas-y-los-fronterizos-en-la-primera-edicion-de-la-pena-los-saltenos--1c6d2688",
+      "container": "17925975315303819",
+      "status": "pending",
+      "attempt_at": "2026-12-05T18:58:26.807173+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
