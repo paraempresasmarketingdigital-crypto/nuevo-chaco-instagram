@@ -1285,8 +1285,8 @@
     "884ca04a3ddd4891b4212f76472f3f96": {
       "slug": "el-megaproyecto-de-ypf-para-exportar-gas-de-vaca-muerta-884ca04a",
       "container": "17926147440303819",
-      "status": "pending",
-      "attempt_at": "2026-12-06T16:55:28.619578+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-06T16:55:30.833827+00:00",
       "template": "photo"
     }
   },
