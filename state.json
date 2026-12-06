@@ -1267,6 +1267,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-06T14:09:55.981573+00:00",
       "template": "photo"
+    },
+    "ab2afe3bc67b4b02b6d4c80b7a30fd99": {
+      "slug": "ricardo-darin-fue-homenajeado-en-la-embajada-de-francia-susana-gimenez-diego-peretti--ab2afe3b",
+      "container": "17926128249303819",
+      "status": "pending",
+      "attempt_at": "2026-12-06T14:57:15.014700+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
