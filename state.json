@@ -1435,6 +1435,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-07T18:38:45.775792+00:00",
       "template": "photo"
+    },
+    "60525189582840a58d0a9e4f84d82964": {
+      "slug": "una-vieja-casona-transformada-en-posada-boutique-que-celebra-el-arte-y-la-buena-vida-60525189",
+      "container": "17926362732303819",
+      "status": "pending",
+      "attempt_at": "2026-12-07T20:07:58.027768+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
