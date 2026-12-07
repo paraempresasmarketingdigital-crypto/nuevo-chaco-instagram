@@ -1344,6 +1344,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-07T01:19:59.903890+00:00",
       "template": "photo"
+    },
+    "dcef99aa75a641158938010b49366878": {
+      "slug": "el-dengue-se-mantiene-fuera-de-temporada-en-el-salvador-y-eleva-la-alerta-sanitaria-e-dcef99aa",
+      "container": "17926215996303819",
+      "status": "pending",
+      "attempt_at": "2026-12-07T02:44:05.935405+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
