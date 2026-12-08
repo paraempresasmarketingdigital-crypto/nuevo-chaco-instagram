@@ -1575,6 +1575,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-08T18:30:56.970966+00:00",
       "template": "photo"
+    },
+    "27fc1f7cb9e24c0cb3bf19ae265ad0d6": {
+      "slug": "tv-y-streaming-del-domingo-river-independiente-rosario-central-boca-colapinto-pumas-7-27fc1f7c",
+      "container": "17926548420303819",
+      "status": "pending",
+      "attempt_at": "2026-12-08T20:59:54.126590+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
