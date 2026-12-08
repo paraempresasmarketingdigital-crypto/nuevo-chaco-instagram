@@ -1470,6 +1470,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-08T00:05:24.270824+00:00",
       "template": "photo"
+    },
+    "23545846df734d5bafefffd5fbc825c2": {
+      "slug": "la-vacia-avenida-del-medio-23545846",
+      "container": "17926393962303819",
+      "status": "pending",
+      "attempt_at": "2026-12-08T01:22:40.030613+00:00",
+      "template": "institutional"
     }
   },
   "cargas_extraordinarias": {
