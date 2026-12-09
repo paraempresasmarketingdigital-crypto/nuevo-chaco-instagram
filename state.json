@@ -1624,6 +1624,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-09T04:38:21.308611+00:00",
       "template": "photo"
+    },
+    "7ad118824f4c42c598682b404eba3e65": {
+      "slug": "el-penal-de-montero-a-copetti-en-el-inicio-de-rosario-central-vs-boca-del-siga-siga-d-7ad11882",
+      "container": "17926613127303819",
+      "status": "pending",
+      "attempt_at": "2026-12-09T06:19:52.718768+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
