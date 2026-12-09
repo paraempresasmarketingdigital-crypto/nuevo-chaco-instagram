@@ -1614,8 +1614,8 @@
     "8a47552cf627415ca59b81f43a1e0001": {
       "slug": "el-asedio-a-la-salud-privada-8a47552c",
       "container": "17926587072303819",
-      "status": "pending",
-      "attempt_at": "2026-12-09T02:51:00.380067+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-09T02:51:01.822616+00:00",
       "template": "photo"
     }
   },
