@@ -1617,6 +1617,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-09T02:51:01.822616+00:00",
       "template": "photo"
+    },
+    "76459124ce4f4864a96ad89983b1f980": {
+      "slug": "estilo-pilar-2026-el-diseno-contemporaneo-habita-sls-pilar-residences-76459124",
+      "container": "17926603830303819",
+      "status": "pending",
+      "attempt_at": "2026-12-09T04:38:19.599748+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
