@@ -1855,6 +1855,13 @@
       "status": "publishing",
       "attempt_at": "2026-12-11T14:54:34.267965+00:00",
       "template": "photo"
+    },
+    "c066820442d34066ab1036d09709155b": {
+      "slug": "calefaccion-en-casa-que-temperatura-recomiendan-los-especialistas-para-combinar-comod-c0668204",
+      "container": "17927154828303819",
+      "status": "pending",
+      "attempt_at": "2026-12-11T16:39:25.679995+00:00",
+      "template": "photo"
     }
   },
   "cargas_extraordinarias": {
