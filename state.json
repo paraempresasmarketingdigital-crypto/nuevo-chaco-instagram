@@ -1938,9 +1938,11 @@
     "c9e28445f5fd438da79c39ccfb0d8aad": {
       "slug": "los-angeles-como-el-estacionamiento-de-una-biblioteca-se-convirtio-en-refugio-para-mu-c9e28445",
       "container": "17928100851303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T11:43:45.867282+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17883108471564929",
+      "published_at": "2026-12-16T11:43:52.002949+00:00"
     }
   },
   "cargas_extraordinarias": {
