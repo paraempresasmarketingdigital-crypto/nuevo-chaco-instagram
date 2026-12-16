@@ -1965,9 +1965,11 @@
     "d6ad3e6af2704303bbb7bd4140592d3b": {
       "slug": "zubac-anota-28-y-los-pacers-vencen-122-108-a-los-pistons-d6ad3e6a",
       "container": "17928185529303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T20:27:57.487867+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18137788337481559",
+      "published_at": "2026-12-16T20:28:02.379246+00:00"
     }
   },
   "cargas_extraordinarias": {
