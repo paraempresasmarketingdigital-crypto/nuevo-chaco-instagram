@@ -2100,9 +2100,11 @@
     "aa082f308dd3463f8a750ffd7db5decb": {
       "slug": "delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconci-aa082f30",
       "container": "17928389184303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T23:07:37.354589+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18130075663901439",
+      "published_at": "2026-12-17T23:07:42.380870+00:00"
     }
   },
   "cargas_extraordinarias": {
