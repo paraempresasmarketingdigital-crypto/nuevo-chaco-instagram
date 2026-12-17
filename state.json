@@ -1983,9 +1983,11 @@
     "b852d742b9f6430abf60b6dba64415a3": {
       "slug": "las-vegas-como-funciona-el-programa-welcome-home-de-terreno-comunitario-para-acceder--b852d742",
       "container": "17928217152303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T01:37:34.230756+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18167369686503655",
+      "published_at": "2026-12-17T01:37:38.817022+00:00"
     }
   },
   "cargas_extraordinarias": {
