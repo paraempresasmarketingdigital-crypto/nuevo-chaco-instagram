@@ -2064,9 +2064,11 @@
     "2e8e2b84d2444179b57bf08cc4bb9350": {
       "slug": "horoscopo-capricornio-de-hoy-15-de-diciembre-de-2026-las-predicciones-para-la-salud-e-2e8e2b84",
       "container": "17928370263303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T19:43:57.991809+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18058682156813427",
+      "published_at": "2026-12-17T19:44:04.599503+00:00"
     }
   },
   "cargas_extraordinarias": {
