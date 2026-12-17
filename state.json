@@ -2109,9 +2109,11 @@
     "54cbc319f387462894e38a3ac1531e74": {
       "slug": "sarampion-confirman-un-tercer-caso-vinculado-al-brote-de-neuquen-en-la-ciudad-de-buen-54cbc319",
       "container": "17928389208303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T23:07:51.914418+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18130270480920650",
+      "published_at": "2026-12-17T23:07:57.367628+00:00"
     }
   },
   "cargas_extraordinarias": {
