@@ -2037,9 +2037,11 @@
     "9ebf568438394dc689b09f433cc888d5": {
       "slug": "horoscopo-acuario-de-hoy-15-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-9ebf5684",
       "container": "17928327819303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T15:02:59.247027+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18117621233131771",
+      "published_at": "2026-12-17T15:03:05.251960+00:00"
     }
   },
   "cargas_extraordinarias": {
