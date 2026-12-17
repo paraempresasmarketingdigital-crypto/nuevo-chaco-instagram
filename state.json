@@ -2019,9 +2019,11 @@
     "32a6656f5997426dafe3ed1a8792c950": {
       "slug": "horoscopo-de-hoy-martes-15-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-32a6656f",
       "container": "17928260298303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T07:46:13.529984+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18113826905218774",
+      "published_at": "2026-12-17T07:46:19.166839+00:00"
     }
   },
   "cargas_extraordinarias": {
