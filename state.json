@@ -2046,9 +2046,11 @@
     "759056405cfa42eca9aa177385e99a18": {
       "slug": "horoscopo-piscis-de-hoy-15-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-75905640",
       "container": "17928327855303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T15:03:15.794787+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17959493844038458",
+      "published_at": "2026-12-17T15:03:20.358364+00:00"
     }
   },
   "cargas_extraordinarias": {
