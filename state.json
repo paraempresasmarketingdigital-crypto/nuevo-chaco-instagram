@@ -2082,9 +2082,11 @@
     "5fc20e2fdd01402ea3006f482c3d055b": {
       "slug": "horoscopo-libra-de-hoy-15-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amor-5fc20e2f",
       "container": "17928370380303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T19:44:31.792829+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18589562398077085",
+      "published_at": "2026-12-17T19:44:37.312781+00:00"
     }
   },
   "cargas_extraordinarias": {
