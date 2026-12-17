@@ -2001,9 +2001,11 @@
     "4a97f63974944fe0958812f7c121c8e0": {
       "slug": "horoscopo-acuario-de-hoy-14-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-4a97f639",
       "container": "17928217203303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T01:38:02.300108+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18668291905027654",
+      "published_at": "2026-12-17T01:38:07.954735+00:00"
     }
   },
   "cargas_extraordinarias": {
