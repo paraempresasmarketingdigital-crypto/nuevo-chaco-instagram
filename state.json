@@ -2010,9 +2010,11 @@
     "44965461bfab45e1b3efe4cb157af45f": {
       "slug": "coalicion-saudita-dice-que-intercepto-un-misil-huti-lanzado-contra-riad-44965461",
       "container": "17928260262303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T07:45:59.439748+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17984233230131120",
+      "published_at": "2026-12-17T07:46:04.742699+00:00"
     }
   },
   "cargas_extraordinarias": {
