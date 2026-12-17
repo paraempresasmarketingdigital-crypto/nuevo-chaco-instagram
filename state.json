@@ -2028,9 +2028,11 @@
     "5e9ee41948474f31b182e38741b0746c": {
       "slug": "el-brutal-accidente-de-tiziano-gravier-el-hijo-de-valeria-mazza-mientras-entrenaba-en-5e9ee419",
       "container": "17928260325303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T07:46:28.299293+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18198427138401580",
+      "published_at": "2026-12-17T07:46:34.224899+00:00"
     }
   },
   "cargas_extraordinarias": {
