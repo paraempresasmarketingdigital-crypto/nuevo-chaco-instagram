@@ -2199,9 +2199,11 @@
     "47a9a7565b584570bdbf2872b019af13": {
       "slug": "lula-reprocha-a-trump-no-haber-reconocido-su-victoria-electoral-en-brasil-47a9a756",
       "container": "17928596520303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T23:39:59.442904+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18084046406394076",
+      "published_at": "2026-12-18T23:40:05.940063+00:00"
     }
   },
   "cargas_extraordinarias": {
