@@ -2181,9 +2181,11 @@
     "ead11c8d525147ebae95210a1700ccfc": {
       "slug": "angela-romero-empresaria-colombiana-que-creo-una-compania-en-florida-sobre-como-enfre-ead11c8d",
       "container": "17928526563303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T15:21:11.833436+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18117572057231752",
+      "published_at": "2026-12-18T15:21:17.370161+00:00"
     }
   },
   "cargas_extraordinarias": {
