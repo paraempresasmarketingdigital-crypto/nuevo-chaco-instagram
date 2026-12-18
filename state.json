@@ -2145,9 +2145,11 @@
     "fc3e5050a0bc4525b36778acd1679793": {
       "slug": "gigante-taiwanes-tsmc-construira-fabrica-de-semiconductores-de-usd-22-000-millones-en-fc3e5050",
       "container": "17928457590303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T08:16:54.204153+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18484906468138758",
+      "published_at": "2026-12-18T08:17:00.380821+00:00"
     }
   },
   "cargas_extraordinarias": {
