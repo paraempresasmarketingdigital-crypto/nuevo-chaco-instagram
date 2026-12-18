@@ -2172,9 +2172,11 @@
     "09f8cccf472342a4a52bf61539aae8f5": {
       "slug": "layla-farange-inmigrante-irani-y-duena-de-un-negocio-en-seattle-sobre-su-nueva-vida-e-09f8cccf",
       "container": "17928526503303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T15:20:55.436517+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17919813204591845",
+      "published_at": "2026-12-18T15:21:01.182087+00:00"
     }
   },
   "cargas_extraordinarias": {
