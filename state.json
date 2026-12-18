@@ -2118,9 +2118,11 @@
     "c09ae37ce822424289c45192eb17d313": {
       "slug": "javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-participa-de-una-cena-organiz-c09ae37c",
       "container": "17928412740303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T02:14:15.502151+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18365325898220883",
+      "published_at": "2026-12-18T02:14:21.770885+00:00"
     }
   },
   "cargas_extraordinarias": {
