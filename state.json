@@ -2127,9 +2127,11 @@
     "236de4d6ddd14aa5a1d67bd3b5217242": {
       "slug": "hablemos-de-libertad-el-control-que-el-gobierno-no-tolera-236de4d6",
       "container": "17928412764303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T02:14:32.934857+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18143218447638148",
+      "published_at": "2026-12-18T02:14:37.459257+00:00"
     }
   },
   "cargas_extraordinarias": {
