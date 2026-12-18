@@ -2163,9 +2163,11 @@
     "61c33635042a43deb7f1a8533aa195dc": {
       "slug": "con-drones-y-en-medio-de-un-temporal-asi-rescataron-el-cuerpo-de-un-turista-frances-q-61c33635",
       "container": "17928457839303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T08:17:24.988096+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18157736107504967",
+      "published_at": "2026-12-18T08:17:30.433048+00:00"
     }
   },
   "cargas_extraordinarias": {
