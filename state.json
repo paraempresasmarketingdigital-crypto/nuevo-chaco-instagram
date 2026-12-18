@@ -2136,9 +2136,11 @@
     "d3497a26b7874086a2a36c709276f9f3": {
       "slug": "son-holandeses-se-enamoraron-de-nuestro-pais-y-reciben-huespedes-en-una-posada-al-pie-d3497a26",
       "container": "17928412785303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T02:14:47.790754+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17920630758471013",
+      "published_at": "2026-12-18T02:14:53.383522+00:00"
     }
   },
   "cargas_extraordinarias": {
