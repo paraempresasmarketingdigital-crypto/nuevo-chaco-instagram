@@ -2154,9 +2154,11 @@
     "06d587ca9afb47f483307a8b1ec90299": {
       "slug": "tras-desfilar-en-paris-julieta-poggio-perdio-su-vuelo-y-quedo-varada-su-angustiante-r-06d587ca",
       "container": "17928457722303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T08:17:09.041214+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17882974068564282",
+      "published_at": "2026-12-18T08:17:14.108490+00:00"
     }
   },
   "cargas_extraordinarias": {
