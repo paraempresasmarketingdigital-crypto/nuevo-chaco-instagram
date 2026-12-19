@@ -2307,9 +2307,11 @@
     "c379e0d1f7474173a07f1977f48dba40": {
       "slug": "navidad-una-invitacion-a-abrir-el-corazon-c379e0d1",
       "container": "17928774021303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T18:49:05.769612+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18007379459801625",
+      "published_at": "2026-12-19T18:49:10.735214+00:00"
     }
   },
   "cargas_extraordinarias": {
