@@ -2343,9 +2343,11 @@
     "cfb4ff61348b49778bec83d87b290d99": {
       "slug": "hay-mas-inundaciones-que-antes-si-el-cambio-climatico-y-la-expansion-de-las-ciudades--cfb4ff61",
       "container": "17928802161303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T22:05:20.660915+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18157249543551322",
+      "published_at": "2026-12-19T22:05:26.188740+00:00"
     }
   },
   "cargas_extraordinarias": {
