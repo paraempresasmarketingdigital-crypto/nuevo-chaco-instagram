@@ -2235,9 +2235,11 @@
     "1845d3a319b74852b07c8df30f92b12d": {
       "slug": "la-provincia-de-buenos-aires-anuncio-que-usara-drones-con-ia-en-las-rutas-durante-el--1845d3a3",
       "container": "17928617835303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T02:39:47.577926+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18126011713745280",
+      "published_at": "2026-12-19T02:39:52.549343+00:00"
     }
   },
   "cargas_extraordinarias": {
