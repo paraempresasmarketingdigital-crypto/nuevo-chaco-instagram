@@ -2316,9 +2316,11 @@
     "043d99c545d64777bd258f3381ed7542": {
       "slug": "eeuu-y-colombia-finalizan-negociacion-de-acuerdo-comercial-que-elimina-aranceles-agri-043d99c5",
       "container": "17928774339303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T18:49:20.569444+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18107423543385782",
+      "published_at": "2026-12-19T18:49:25.682901+00:00"
     }
   },
   "cargas_extraordinarias": {
