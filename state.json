@@ -2325,9 +2325,11 @@
     "176ba6561c804a8f8bc9a9995d5d3d8e": {
       "slug": "horoscopo-de-hoy-jueves-17-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-176ba656",
       "container": "17928802017303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T22:04:51.757917+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18351396541258172",
+      "published_at": "2026-12-19T22:04:56.890395+00:00"
     }
   },
   "cargas_extraordinarias": {
