@@ -2271,9 +2271,11 @@
     "59fec36b3700454293c2625e4b69db0f": {
       "slug": "exmilitar-extraditado-de-australia-a-eeuu-por-cargos-de-entrenar-a-pilotos-chinos-59fec36b",
       "container": "17928728271303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T14:38:58.112138+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18040523108850836",
+      "published_at": "2026-12-19T14:39:03.732944+00:00"
     }
   },
   "cargas_extraordinarias": {
