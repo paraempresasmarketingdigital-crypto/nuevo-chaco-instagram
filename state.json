@@ -2298,9 +2298,11 @@
     "2eb408f83742499f83f29776049bfebd": {
       "slug": "indiana-aplicara-requisitos-laborales-de-medicaid-sin-el-periodo-de-gracia-federal-a--2eb408f8",
       "container": "17928773985303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T18:48:52.579905+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18103691438560635",
+      "published_at": "2026-12-19T18:48:57.134553+00:00"
     }
   },
   "cargas_extraordinarias": {
