@@ -2226,9 +2226,11 @@
     "843a0a0d667a4e49aa5f3db8f2a17efb": {
       "slug": "eeuu-renueva-acuerdo-intercambio-monedas-con-argentina-por-20-000-millones-de-dolares-843a0a0d",
       "container": "17928617793303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T02:39:32.177153+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18118663730170613",
+      "published_at": "2026-12-19T02:39:37.319118+00:00"
     }
   },
   "cargas_extraordinarias": {
