@@ -2280,9 +2280,11 @@
     "bded22ce45d54c87beb276402057faeb": {
       "slug": "expertos-ven-estabilizacion-y-retos-pendientes-tras-el-cuarto-encuentro-xi-trump-en-2-bded22ce",
       "container": "17928728313303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T14:39:13.852001+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18104487428558341",
+      "published_at": "2026-12-19T14:39:19.243733+00:00"
     }
   },
   "cargas_extraordinarias": {
