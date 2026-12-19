@@ -2244,9 +2244,11 @@
     "1949c26440334f4e968d0a4ef2f6de24": {
       "slug": "emerson-hilbrands-el-nino-de-12-anos-que-comenzo-a-estudiar-en-casa-y-ya-fue-admitido-1949c264",
       "container": "17928667839303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T08:34:35.954575+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18023232473973104",
+      "published_at": "2026-12-19T08:34:42.031782+00:00"
     }
   },
   "cargas_extraordinarias": {
