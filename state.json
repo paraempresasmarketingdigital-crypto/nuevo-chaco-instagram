@@ -2334,9 +2334,11 @@
     "05ad545c903a43ca97f990ed9a48a152": {
       "slug": "con-cambios-diputados-le-dio-media-sancion-a-la-ley-malvinas-que-penaliza-la-explotac-05ad545c",
       "container": "17928802068303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T22:05:06.315416+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18137198458705347",
+      "published_at": "2026-12-19T22:05:11.032252+00:00"
     }
   },
   "cargas_extraordinarias": {
