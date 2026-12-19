@@ -2262,9 +2262,11 @@
     "b5e152e4f23a4a468779c37b48d35323": {
       "slug": "quiniela-de-santa-fe-resultado-del-sorteo-de-la-nocturna-de-hoy-miercoles-16-de-dicie-b5e152e4",
       "container": "17928667995303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T08:35:09.162349+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18424406806085373",
+      "published_at": "2026-12-19T08:35:16.805007+00:00"
     }
   },
   "cargas_extraordinarias": {
