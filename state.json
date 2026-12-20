@@ -2352,9 +2352,11 @@
     "e59e2718a4904038a2b20767b561e5c4": {
       "slug": "cenar-en-un-hotel-para-navidad-o-ano-nuevo-7-propuestas-en-buenos-aires-sus-menus-y-p-e59e2718",
       "container": "17928826056303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T00:54:18.935779+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18133729081928162",
+      "published_at": "2026-12-20T00:54:23.840099+00:00"
     }
   },
   "cargas_extraordinarias": {
