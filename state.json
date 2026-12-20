@@ -2433,9 +2433,11 @@
     "3f3743f11af745d895a9ed1126aca1f2": {
       "slug": "uatre-la-justicia-federal-de-tucuman-se-declaro-incompetente-pero-el-juez-sebastian-r-3f3743f1",
       "container": "17928990339303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T17:45:10.971904+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121589984041068",
+      "published_at": "2026-12-20T17:45:16.618787+00:00"
     }
   },
   "cargas_extraordinarias": {
