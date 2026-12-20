@@ -2424,9 +2424,11 @@
     "10096ed4ef3246e7a4eb91d3eae279b9": {
       "slug": "nba-firma-acuerdo-en-doha-con-qatar-sports-investments-dueno-del-psg-10096ed4",
       "container": "17928935688303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T12:52:52.164561+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18107478272529079",
+      "published_at": "2026-12-20T12:52:56.573880+00:00"
     }
   },
   "cargas_extraordinarias": {
