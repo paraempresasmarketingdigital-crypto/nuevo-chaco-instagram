@@ -2460,9 +2460,11 @@
     "b6aedd2c9884439cb24e478ff7f423f8": {
       "slug": "historia-secreta-del-acuerdo-con-bessent-una-frase-de-caputo-y-los-temblores-en-el-me-b6aedd2c",
       "container": "17929014345303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T21:31:25.722486+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18105487430393629",
+      "published_at": "2026-12-20T21:31:33.631198+00:00"
     }
   },
   "cargas_extraordinarias": {
