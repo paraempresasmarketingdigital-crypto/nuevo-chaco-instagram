@@ -2379,9 +2379,11 @@
     "ce2b4854deb541b082ab615e52d1c836": {
       "slug": "en-educacion-esta-en-juego-el-futuro-de-miles-de-jovenes-ce2b4854",
       "container": "17928876534303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T06:14:57.868585+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18006080321814706",
+      "published_at": "2026-12-20T06:15:04.637441+00:00"
     }
   },
   "cargas_extraordinarias": {
