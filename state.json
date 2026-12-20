@@ -2478,9 +2478,11 @@
     "226670070272422d8e13a2070924a537": {
       "slug": "el-restaurante-escondido-en-villa-crespo-que-recrea-una-cueva-y-propone-una-experienc-22667007",
       "container": "17929014489303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T21:31:57.724828+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17921943402510399",
+      "published_at": "2026-12-20T21:32:03.000492+00:00"
     }
   },
   "cargas_extraordinarias": {
