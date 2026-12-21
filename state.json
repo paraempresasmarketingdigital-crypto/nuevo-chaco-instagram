@@ -2532,9 +2532,11 @@
     "58d1479e7f4843c7ae5aeac39e91f486": {
       "slug": "brunson-falla-en-la-linea-y-wizards-resisten-para-vencer-108-105-a-knicks-58d1479e",
       "container": "17929078842303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T07:14:18.121031+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135381053478417",
+      "published_at": "2026-12-21T07:14:23.861717+00:00"
     }
   },
   "cargas_extraordinarias": {
