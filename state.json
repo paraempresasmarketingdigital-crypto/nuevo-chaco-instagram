@@ -2550,9 +2550,11 @@
     "90bfb9fd6623408f99825ce87c2fd1e1": {
       "slug": "hornets-encestan-23-triples-y-vencen-121-109-al-thunder-para-su-4ta-victoria-seguida-90bfb9fd",
       "container": "17929164723303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T16:53:10.797183+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18105478115545732",
+      "published_at": "2026-12-21T16:53:16.679442+00:00"
     }
   },
   "cargas_extraordinarias": {
