@@ -2487,9 +2487,11 @@
     "541ad2bed528415d94fefb47009ccb23": {
       "slug": "reforma-electoral-reglas-claras-para-una-democracia-de-calidad-541ad2be",
       "container": "17929030722303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T00:44:33.987203+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17973160329216652",
+      "published_at": "2026-12-21T00:44:38.819168+00:00"
     }
   },
   "cargas_extraordinarias": {
