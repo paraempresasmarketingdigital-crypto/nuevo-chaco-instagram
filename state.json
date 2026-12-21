@@ -2577,9 +2577,11 @@
     "e1ca5d9a81f64ad3a88ef81869cc666b": {
       "slug": "wanda-nara-dejo-afuera-a-evangelina-anderson-de-la-fiesta-por-sus-40-anos-el-rol-de-m-e1ca5d9a",
       "container": "17929219755303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T23:34:32.255703+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18485231149185189",
+      "published_at": "2026-12-21T23:34:36.598669+00:00"
     }
   },
   "cargas_extraordinarias": {
