@@ -2613,9 +2613,11 @@
     "6e61b1aebe444cc7a2bc6dcfa809fe09": {
       "slug": "con-8-puntos-de-toumani-camara-en-prorroga-blazers-cortan-racha-de-4-triunfos-de-horn-6e61b1ae",
       "container": "17929257258303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T04:13:07.059176+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17872353072668460",
+      "published_at": "2026-12-22T04:13:12.494036+00:00"
     }
   },
   "cargas_extraordinarias": {
