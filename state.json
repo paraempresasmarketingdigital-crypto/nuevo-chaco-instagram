@@ -2604,9 +2604,11 @@
     "1ccc03194d54473abe669bcf92855b0a": {
       "slug": "marco-rubio-dice-que-el-cambio-en-cuba-tomara-tiempo-y-no-sucedera-en-un-solo-evento-1ccc0319",
       "container": "17929257207303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T04:12:50.811833+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17981954388152478",
+      "published_at": "2026-12-22T04:12:58.835471+00:00"
     }
   },
   "cargas_extraordinarias": {
