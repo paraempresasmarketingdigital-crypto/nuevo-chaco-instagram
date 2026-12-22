@@ -2694,9 +2694,11 @@
     "4634be1c1e9546efb7ead6ee014752d7": {
       "slug": "tini-stoessel-y-rodrigo-de-paul-dieron-el-si-en-una-ceremonia-simbolica-4634be1c",
       "container": "17929435587303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T23:34:07.868034+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17918732775589863",
+      "published_at": "2026-12-22T23:34:12.883140+00:00"
     }
   },
   "cargas_extraordinarias": {
