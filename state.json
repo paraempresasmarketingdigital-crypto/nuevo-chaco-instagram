@@ -2640,9 +2640,11 @@
     "dc6e1fb8ab1c48e682fdc03ee1c81df9": {
       "slug": "el-ingrediente-de-lata-que-puede-convertir-un-pure-de-papas-en-una-guarnicion-cremosa-dc6e1fb8",
       "container": "17929331007303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T11:35:12.224139+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136052485852816",
+      "published_at": "2026-12-22T11:35:18.753958+00:00"
     }
   },
   "cargas_extraordinarias": {
