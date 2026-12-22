@@ -2685,9 +2685,11 @@
     "1f2dda57d083467898b02be852339bb7": {
       "slug": "en-fotos-de-stefi-roitman-a-jimena-baron-los-mejores-looks-de-la-boda-de-tini-stoesse-1f2dda57",
       "container": "17929435554303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T23:33:51.748951+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17955872157055553",
+      "published_at": "2026-12-22T23:33:57.603447+00:00"
     }
   },
   "cargas_extraordinarias": {
