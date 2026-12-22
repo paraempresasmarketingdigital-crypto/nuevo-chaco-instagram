@@ -2595,9 +2595,11 @@
     "bf6a971db7234ae9b204cd48c44b46a4": {
       "slug": "la-importancia-del-ambiente-que-ponemos-en-peligro-bf6a971d",
       "container": "17929257174303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T04:12:36.063177+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18112708481322039",
+      "published_at": "2026-12-22T04:12:40.732041+00:00"
     }
   },
   "cargas_extraordinarias": {
