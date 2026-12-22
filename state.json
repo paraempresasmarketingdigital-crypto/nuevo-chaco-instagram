@@ -2631,9 +2631,11 @@
     "a030dedc978947739a34f5e44d5afe20": {
       "slug": "controlador-aereo-denuncia-riesgos-en-los-vuelos-por-una-nueva-herramienta-de-ia-en-e-a030dedc",
       "container": "17929330968303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T11:34:54.523988+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18114440798347271",
+      "published_at": "2026-12-22T11:35:00.867959+00:00"
     }
   },
   "cargas_extraordinarias": {
