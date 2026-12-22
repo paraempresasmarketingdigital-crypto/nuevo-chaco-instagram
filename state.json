@@ -2649,9 +2649,11 @@
     "1f4cdb4c769b47ebb190951a6357a589": {
       "slug": "otamendi-y-tapia-una-relacion-que-se-enfria-cada-vez-mas-los-tres-gestos-que-encendie-1f4cdb4c",
       "container": "17929396182303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T18:16:07.183768+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18067685102802076",
+      "published_at": "2026-12-22T18:16:13.561974+00:00"
     }
   },
   "cargas_extraordinarias": {
