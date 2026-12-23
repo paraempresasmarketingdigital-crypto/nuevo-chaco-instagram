@@ -2712,9 +2712,11 @@
     "7d76efc43ced4329a75b80d924e22436": {
       "slug": "de-la-patagonia-a-primera-el-largo-viaje-de-deportivo-madryn-al-cielo-del-futbol-no-p-7d76efc4",
       "container": "17929465692303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T03:40:42.648511+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18006900861046732",
+      "published_at": "2026-12-23T03:40:48.149264+00:00"
     }
   },
   "cargas_extraordinarias": {
