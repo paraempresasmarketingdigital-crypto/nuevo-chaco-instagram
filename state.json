@@ -2703,9 +2703,11 @@
     "1359185c9c5b43b6b5b2f443398cc535": {
       "slug": "vamos-a-hacer-la-ultima-foto-las-horas-finales-de-de-la-rua-en-casa-rosada-en-imagene-1359185c",
       "container": "17929465656303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T03:40:23.913217+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18069633506527538",
+      "published_at": "2026-12-23T03:40:29.508383+00:00"
     }
   },
   "cargas_extraordinarias": {
