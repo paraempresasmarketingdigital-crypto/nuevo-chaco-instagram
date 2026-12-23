@@ -2748,9 +2748,11 @@
     "b1ab688f91704ba489ece2ac1991bc24": {
       "slug": "estados-unidos-ataco-una-supuesta-embarcacion-narco-y-mato-a-cuatro-personas-en-el-ca-b1ab688f",
       "container": "17929515576303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T10:55:55.229669+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17970432792216673",
+      "published_at": "2026-12-23T10:56:00.181440+00:00"
     }
   },
   "cargas_extraordinarias": {
