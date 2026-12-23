@@ -2757,9 +2757,11 @@
     "9044f00eb8b141e8a0e1ae0adf8d8e28": {
       "slug": "messi-y-tevez-una-charla-ultra-intima-en-el-vestuario-de-la-bombonera-los-planes-en-m-9044f00e",
       "container": "17929581810303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T17:54:31.797596+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17981337651175937",
+      "published_at": "2026-12-23T17:54:35.971404+00:00"
     }
   },
   "cargas_extraordinarias": {
