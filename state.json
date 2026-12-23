@@ -2721,9 +2721,11 @@
     "cb9f7092030c4398a2dc5776b8d5e120": {
       "slug": "como-ganar-un-oscar-un-manual-para-aprendices-cb9f7092",
       "container": "17929465740303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T03:40:57.677241+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17995559319093030",
+      "published_at": "2026-12-23T03:41:03.811775+00:00"
     }
   },
   "cargas_extraordinarias": {
