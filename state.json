@@ -2775,9 +2775,11 @@
     "aac2dfd66aff4d3d8e47ce4e65b12411": {
       "slug": "cavaliers-vencen-a-jazz-119-115-para-su-primera-victoria-en-casa-en-un-mes-aac2dfd6",
       "container": "17929581978303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T17:55:00.108014+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123353165323638",
+      "published_at": "2026-12-23T17:55:05.040229+00:00"
     }
   },
   "cargas_extraordinarias": {
