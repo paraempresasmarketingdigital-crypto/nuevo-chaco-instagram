@@ -2739,9 +2739,11 @@
     "fe51eeea95a741ac9526bc56d7d6c4f2": {
       "slug": "soberania-tener-razon-no-basta-hay-que-hacerla-valer-fe51eeea",
       "container": "17929515549303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T10:55:40.096112+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124588082016048",
+      "published_at": "2026-12-23T10:55:46.590370+00:00"
     }
   },
   "cargas_extraordinarias": {
