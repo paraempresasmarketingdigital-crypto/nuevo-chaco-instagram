@@ -2730,9 +2730,11 @@
     "461591c009ce4ad78d73902d0ef2abe4": {
       "slug": "el-republicanismo-disruptivo-del-presidente-javier-milei-461591c0",
       "container": "17929515522303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T10:55:25.985425+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18093886949295036",
+      "published_at": "2026-12-23T10:55:31.667184+00:00"
     }
   },
   "cargas_extraordinarias": {
