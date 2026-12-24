@@ -2856,9 +2856,11 @@
     "288a7187f3e9434c9241561e77e0dbb7": {
       "slug": "horoscopo-de-hoy-martes-22-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-288a7187",
       "container": "17929770627303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T17:28:05.738010+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18404928169162335",
+      "published_at": "2026-12-24T17:28:10.289058+00:00"
     }
   },
   "cargas_extraordinarias": {
