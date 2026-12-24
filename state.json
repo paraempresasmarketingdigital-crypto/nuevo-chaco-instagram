@@ -2820,9 +2820,11 @@
     "9a2e076778134633ba37031c28298ecb": {
       "slug": "susana-gimenez-la-invitada-sorpresa-para-mirtha-legrand-en-su-despedida-sus-mensajes--9a2e0767",
       "container": "17929698708303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T10:24:22.093325+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18043218758892474",
+      "published_at": "2026-12-24T10:24:27.351157+00:00"
     }
   },
   "cargas_extraordinarias": {
