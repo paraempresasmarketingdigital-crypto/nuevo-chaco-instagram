@@ -2793,9 +2793,11 @@
     "739999c5676749229907b9b13af265a8": {
       "slug": "cumbia-choripan-y-estrellas-mundiales-la-trastienda-de-la-despedida-de-carlos-tevez-739999c5",
       "container": "17929651119303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T03:14:39.035458+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18003905967018496",
+      "published_at": "2026-12-24T03:14:45.592020+00:00"
     }
   },
   "cargas_extraordinarias": {
