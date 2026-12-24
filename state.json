@@ -2874,9 +2874,11 @@
     "5cd926b0e96e4bb6bd746ea3b1cbc19b": {
       "slug": "horoscopo-acuario-de-hoy-22-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-5cd926b0",
       "container": "17929815339303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T22:12:48.759521+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124604827966972",
+      "published_at": "2026-12-24T22:12:53.559143+00:00"
     }
   },
   "cargas_extraordinarias": {
