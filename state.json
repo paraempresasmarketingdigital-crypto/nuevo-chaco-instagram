@@ -2784,9 +2784,11 @@
     "8ab510cbf72447af8bd32dd71e2521f4": {
       "slug": "lance-bass-exintegrante-de-nsync-revela-como-su-diagnostico-de-diabetes-cambio-la-man-8ab510cb",
       "container": "17929620231303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T03:14:18.717253+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17962842822290192",
+      "published_at": "2026-12-24T03:14:26.560820+00:00"
     }
   },
   "cargas_extraordinarias": {
