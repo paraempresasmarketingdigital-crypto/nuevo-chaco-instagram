@@ -2847,9 +2847,11 @@
     "1cc6383eb21d42618db1972f947326e5": {
       "slug": "queria-ser-abogado-pero-su-primer-jefe-le-cambio-la-vida-asi-construyo-costco-un-giga-1cc6383e",
       "container": "17929770375303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T17:27:48.027972+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17985280182128932",
+      "published_at": "2026-12-24T17:27:53.797305+00:00"
     }
   },
   "cargas_extraordinarias": {
