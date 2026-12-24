@@ -2865,9 +2865,11 @@
     "510c05b626344b9f9b09e03fcdcdc7b4": {
       "slug": "terence-tao-uno-de-los-mejores-matematicos-del-mundo-advierte-sobre-la-ia-si-sustitui-510c05b6",
       "container": "17929770705303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T17:28:21.856152+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18383272603300633",
+      "published_at": "2026-12-24T17:28:26.861009+00:00"
     }
   },
   "cargas_extraordinarias": {
