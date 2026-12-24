@@ -2838,9 +2838,11 @@
     "0cbc54e8ecac40e5882c7a47c29aaa2d": {
       "slug": "mirtha-legrand-en-su-regreso-a-la-television-este-es-mi-ultimo-programa-0cbc54e8",
       "container": "17929698777303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T10:24:52.165826+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121736816032255",
+      "published_at": "2026-12-24T10:24:56.975037+00:00"
     }
   },
   "cargas_extraordinarias": {
