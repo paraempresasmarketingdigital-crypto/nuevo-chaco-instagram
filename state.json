@@ -2892,9 +2892,11 @@
     "7467377b5a11499db4a9df05c0845393": {
       "slug": "horoscopo-sagitario-de-hoy-22-de-diciembre-de-2026-las-predicciones-para-la-salud-el--7467377b",
       "container": "17929815474303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T22:13:15.540319+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17955967020356457",
+      "published_at": "2026-12-24T22:13:19.665675+00:00"
     }
   },
   "cargas_extraordinarias": {
