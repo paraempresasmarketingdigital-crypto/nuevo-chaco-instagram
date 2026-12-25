@@ -2973,9 +2973,11 @@
     "6d6df267f6d84593abd3c7e5f29c6a2f": {
       "slug": "por-cadena-nacional-milei-busco-mostrar-solidez-financiera-para-el-ano-electoral-cont-6d6df267",
       "container": "17929995069303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T16:52:28.771218+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17964706563321990",
+      "published_at": "2026-12-25T16:52:33.507597+00:00"
     }
   },
   "cargas_extraordinarias": {
