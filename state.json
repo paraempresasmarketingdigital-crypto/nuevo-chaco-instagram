@@ -2946,9 +2946,11 @@
     "ec752b65f5ab40f9ad3811d7e212c712": {
       "slug": "a-que-hora-es-la-superluna-del-23-de-diciembre-de-2026-horarios-por-region-y-consejos-ec752b65",
       "container": "17929921179303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T09:30:50.886520+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18115003958242138",
+      "published_at": "2026-12-25T09:30:57.044547+00:00"
     }
   },
   "cargas_extraordinarias": {
