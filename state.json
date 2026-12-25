@@ -2919,9 +2919,11 @@
     "8bd3e39b55fe4a9caf8b911d3f9f2a06": {
       "slug": "mirtha-legrand-se-despide-de-la-tv-en-vivo-el-programa-especial-del-adios-a-la-televi-8bd3e39b",
       "container": "17929852998303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T02:35:36.031906+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122312060273374",
+      "published_at": "2026-12-25T02:35:41.851862+00:00"
     }
   },
   "cargas_extraordinarias": {
