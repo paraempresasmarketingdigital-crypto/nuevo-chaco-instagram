@@ -2991,9 +2991,11 @@
     "1b17f930e2064030900635d2062ac5ad": {
       "slug": "la-gran-final-de-es-mi-sueno-2-quienes-son-los-ganadores-de-la-segunda-temporada-1b17f930",
       "container": "17930041563303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T21:57:35.302469+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18244814848321839",
+      "published_at": "2026-12-25T21:57:39.952281+00:00"
     }
   },
   "cargas_extraordinarias": {
