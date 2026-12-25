@@ -2910,9 +2910,11 @@
     "44baf8eea7914cb78f9622a7e6b0f875": {
       "slug": "casa-con-proteccion-patrimonial-que-se-puede-reformar-y-que-no-antes-de-comprarla-44baf8ee",
       "container": "17929852974303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T02:35:22.151031+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18002832522059582",
+      "published_at": "2026-12-25T02:35:27.604930+00:00"
     }
   },
   "cargas_extraordinarias": {
