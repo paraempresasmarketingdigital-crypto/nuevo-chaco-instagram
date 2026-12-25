@@ -2937,9 +2937,11 @@
     "af5ae5430f374edbaf6db5cb9ffecaba": {
       "slug": "un-tornado-devasto-su-ciudad-y-ella-descubrio-cuanto-consuelo-daba-una-colcha-anos-de-af5ae543",
       "container": "17929921083303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T09:30:36.206488+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136486406482699",
+      "published_at": "2026-12-25T09:30:41.390177+00:00"
     }
   },
   "cargas_extraordinarias": {
