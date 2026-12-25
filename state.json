@@ -2955,9 +2955,11 @@
     "aab0b3406d624e2d830562cdfd931642": {
       "slug": "el-pensamiento-magico-de-las-fiestas-aab0b340",
       "container": "17929994967303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T16:51:56.605508+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17922053028514718",
+      "published_at": "2026-12-25T16:52:02.139300+00:00"
     }
   },
   "cargas_extraordinarias": {
