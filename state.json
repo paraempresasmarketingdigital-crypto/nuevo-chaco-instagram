@@ -3036,8 +3036,8 @@
     "785024d288ee4a728384f5be935535c2": {
       "slug": "denunciaron-el-robo-de-mas-de-6-000-juguetes-destinados-a-ninos-de-bajos-recursos-en--785024d2",
       "container": "17930130384303819",
-      "status": "pending",
-      "attempt_at": "2026-12-26T09:03:32.832495+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-26T09:03:34.227511+00:00",
       "template": "photo"
     }
   },
