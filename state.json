@@ -3090,9 +3090,11 @@
     "36168ef97ee845b8b8b33ccd19d58eb5": {
       "slug": "horoscopo-de-hoy-jueves-24-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-36168ef9",
       "container": "17930230437303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T19:43:49.083535+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121013522041350",
+      "published_at": "2026-12-26T19:43:54.289887+00:00"
     }
   },
   "cargas_extraordinarias": {
