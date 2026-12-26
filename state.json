@@ -3072,9 +3072,11 @@
     "0a1b9076031c4fa69b2bc65059e98eac": {
       "slug": "el-romantico-mensaje-de-lali-esposito-a-pedro-rosemblat-luego-de-que-la-defendiera-an-0a1b9076",
       "container": "17930193909303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T15:41:12.565861+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18396135439236028",
+      "published_at": "2026-12-26T15:41:17.606332+00:00"
     }
   },
   "cargas_extraordinarias": {
