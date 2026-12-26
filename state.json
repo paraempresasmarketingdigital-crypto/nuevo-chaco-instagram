@@ -3135,9 +3135,11 @@
     "0bfff3ae0fe24f3db47ac78a7cab8327": {
       "slug": "la-agenda-de-la-tv-del-jueves-el-programa-de-lavecchia-y-los-especiales-de-los-mundia-0bfff3ae",
       "container": "17930258019303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T23:02:50.863793+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18115144192919566",
+      "published_at": "2026-12-26T23:02:55.403526+00:00"
     }
   },
   "cargas_extraordinarias": {
