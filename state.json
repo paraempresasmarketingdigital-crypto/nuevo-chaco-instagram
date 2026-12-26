@@ -3054,9 +3054,11 @@
     "fe181ab699114c3db9912b0f9e319852": {
       "slug": "rio-de-janeiro-cobrara-una-tasa-turistica-desde-este-verano-cuanto-deberan-pagar-los--fe181ab6",
       "container": "17930130438303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T09:04:00.144210+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18114463874189971",
+      "published_at": "2026-12-26T09:04:04.324659+00:00"
     }
   },
   "cargas_extraordinarias": {
