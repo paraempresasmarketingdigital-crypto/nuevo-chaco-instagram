@@ -3117,9 +3117,11 @@
     "8eda6a317ec64d9cbf203cea3f47279f": {
       "slug": "horoscopo-capricornio-de-hoy-24-de-diciembre-de-2026-las-predicciones-para-la-salud-e-8eda6a31",
       "container": "17930257896303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T23:02:23.358991+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17924256339541982",
+      "published_at": "2026-12-26T23:02:29.033238+00:00"
     }
   },
   "cargas_extraordinarias": {
