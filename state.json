@@ -3081,9 +3081,11 @@
     "00bf9185ea0d42a79a34266a6b4ee120": {
       "slug": "el-operativo-empatia-de-milei-y-el-incomodo-final-que-no-supo-manejar-rosemblat-00bf9185",
       "container": "17930193939303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T15:41:26.033800+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17964458088015532",
+      "published_at": "2026-12-26T15:41:30.823646+00:00"
     }
   },
   "cargas_extraordinarias": {
