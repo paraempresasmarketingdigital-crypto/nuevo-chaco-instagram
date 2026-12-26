@@ -3063,9 +3063,11 @@
     "e8b80e4026de4f34893143daa488ff98": {
       "slug": "quiniela-de-santa-fe-resultado-del-sorteo-de-la-nocturna-de-hoy-miercoles-23-de-dicie-e8b80e40",
       "container": "17930193873303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T15:40:58.356833+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17899263720438518",
+      "published_at": "2026-12-26T15:41:03.847956+00:00"
     }
   },
   "cargas_extraordinarias": {
