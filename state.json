@@ -3108,9 +3108,11 @@
     "cfb696073f4744ef8926909c57774500": {
       "slug": "horoscopo-piscis-de-hoy-24-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-cfb69607",
       "container": "17930230503303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T19:44:19.504020+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18119837291268802",
+      "published_at": "2026-12-26T19:44:24.205450+00:00"
     }
   },
   "cargas_extraordinarias": {
