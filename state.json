@@ -3126,9 +3126,11 @@
     "7633215b698c41989f74d8e80fbd42f6": {
       "slug": "la-familia-de-areco-que-hace-el-mejor-alfajor-del-mundo-y-les-dijo-que-no-a-inversore-7633215b",
       "container": "17930257953303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T23:02:37.902920+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18089887031342387",
+      "published_at": "2026-12-26T23:02:42.472748+00:00"
     }
   },
   "cargas_extraordinarias": {
