@@ -3018,9 +3018,11 @@
     "0990cdd6ce374aafbf95b435bb10e334": {
       "slug": "horoscopo-de-hoy-miercoles-23-de-diciembre-las-predicciones-para-la-salud-el-amor-y-e-0990cdd6",
       "container": "17930075403303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T02:18:25.060519+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17994083535065970",
+      "published_at": "2026-12-26T02:18:29.539310+00:00"
     }
   },
   "cargas_extraordinarias": {
