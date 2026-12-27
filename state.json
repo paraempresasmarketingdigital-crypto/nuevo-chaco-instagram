@@ -3189,9 +3189,11 @@
     "d6e3b1b7f9424a1db95e1efccac1993e": {
       "slug": "estados-unidos-con-problemas-por-las-tormentas-nochebuena-con-retrasos-cancelaciones--d6e3b1b7",
       "container": "17930339622303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T09:26:42.628044+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18132031070292976",
+      "published_at": "2026-12-27T09:26:47.462969+00:00"
     }
   },
   "cargas_extraordinarias": {
