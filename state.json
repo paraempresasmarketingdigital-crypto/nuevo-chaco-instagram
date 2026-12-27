@@ -3243,9 +3243,11 @@
     "b71e1d5ac6d94c22ab5923ba602fba3b": {
       "slug": "horoscopo-acuario-de-hoy-25-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-b71e1d5a",
       "container": "17930434563303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T21:01:27.606573+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18143391751640883",
+      "published_at": "2026-12-27T21:01:32.081353+00:00"
     }
   },
   "cargas_extraordinarias": {
