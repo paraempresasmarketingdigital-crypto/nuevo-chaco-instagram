@@ -3225,9 +3225,11 @@
     "23ac2f2e41bc4ec6bd5dfaf0848f03b1": {
       "slug": "horoscopo-piscis-de-hoy-25-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-23ac2f2e",
       "container": "17930434494303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T21:00:58.094603+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18355642036286910",
+      "published_at": "2026-12-27T21:01:03.093467+00:00"
     }
   },
   "cargas_extraordinarias": {
