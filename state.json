@@ -3144,9 +3144,11 @@
     "42773ce67e3a4712a156c1c64f4d9a16": {
       "slug": "fin-al-poder-feudal-de-insfran-42773ce6",
       "container": "17930281662303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T02:32:41.953742+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18661937398063348",
+      "published_at": "2026-12-27T02:32:47.221261+00:00"
     }
   },
   "cargas_extraordinarias": {
