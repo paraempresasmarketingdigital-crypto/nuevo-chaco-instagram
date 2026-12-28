@@ -3261,9 +3261,11 @@
     "a54e5a8822494bbe866cd3dc4a6a4f2d": {
       "slug": "javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-ee-uu-va-a-provocar-que-recu-a54e5a88",
       "container": "17930458212303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T01:00:58.064657+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18116388797193872",
+      "published_at": "2026-12-28T01:01:03.421321+00:00"
     }
   },
   "cargas_extraordinarias": {
