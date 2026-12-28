@@ -3288,9 +3288,11 @@
     "b8d527d4a0d74a8d8c1644fd9cbed5b8": {
       "slug": "adios-al-ice-la-familia-de-un-hombre-herido-en-un-operativo-en-san-antonio-lleva-el-c-b8d527d4",
       "container": "17930506068303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T08:01:55.574645+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18050984900829612",
+      "published_at": "2026-12-28T08:02:01.422597+00:00"
     }
   },
   "cargas_extraordinarias": {
