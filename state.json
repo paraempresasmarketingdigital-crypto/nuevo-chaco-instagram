@@ -3270,8 +3270,8 @@
     "57e26fa25435412cbd420e4f83f640d3": {
       "slug": "hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-viernes-25-de-dicie-57e26fa2",
       "container": "17930458242303819",
-      "status": "pending",
-      "attempt_at": "2026-12-28T01:01:12.685580+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-28T01:01:14.013935+00:00",
       "template": "photo"
     }
   },
