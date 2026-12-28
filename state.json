@@ -3324,9 +3324,11 @@
     "282db9fac8324db59d75e7df563652c5": {
       "slug": "horoscopo-capricornio-de-hoy-26-de-diciembre-de-2026-las-predicciones-para-la-salud-e-282db9fa",
       "container": "17930594214303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T18:58:35.944408+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18131725135901951",
+      "published_at": "2026-12-28T18:58:40.899842+00:00"
     }
   },
   "cargas_extraordinarias": {
