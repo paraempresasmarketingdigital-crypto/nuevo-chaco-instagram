@@ -3306,9 +3306,11 @@
     "c2766acd17b54d09829fd6882f481f41": {
       "slug": "rusia-lanzo-un-ataque-con-misiles-sobre-kiev-tras-la-tregua-de-navidad-c2766acd",
       "container": "17930594064303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T18:58:05.221659+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18127113617057681",
+      "published_at": "2026-12-28T18:58:10.683936+00:00"
     }
   },
   "cargas_extraordinarias": {
