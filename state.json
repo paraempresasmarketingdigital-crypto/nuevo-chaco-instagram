@@ -3315,9 +3315,11 @@
     "90636eedcba94a498ee989a7989b503d": {
       "slug": "planto-un-jardin-en-el-patio-delantero-de-su-casa-como-un-hobby-y-termino-creando-una-90636eed",
       "container": "17930594184303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T18:58:21.230691+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18081806567775490",
+      "published_at": "2026-12-28T18:58:26.446244+00:00"
     }
   },
   "cargas_extraordinarias": {
