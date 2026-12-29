@@ -3423,9 +3423,11 @@
     "091a8e88fa804d9ba78c98932ded1bcc": {
       "slug": "horoscopo-piscis-de-hoy-27-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amo-091a8e88",
       "container": "17930781060303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T23:30:44.335970+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18125182637002098",
+      "published_at": "2026-12-29T23:30:50.734572+00:00"
     }
   },
   "cargas_extraordinarias": {
