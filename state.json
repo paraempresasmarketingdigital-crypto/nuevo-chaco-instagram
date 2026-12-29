@@ -3387,9 +3387,11 @@
     "a9ac511601594517ac810d442519a26b": {
       "slug": "una-trompada-voladora-por-la-espalda-y-una-huida-insolita-el-escandaloso-final-de-un--a9ac5116",
       "container": "17930753700303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T17:57:30.569251+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17921607687665352",
+      "published_at": "2026-12-29T17:57:36.086447+00:00"
     }
   },
   "cargas_extraordinarias": {
