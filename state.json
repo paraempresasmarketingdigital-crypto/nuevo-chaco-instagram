@@ -3378,8 +3378,8 @@
     "a364f88a0fb64c2581367aba45950965": {
       "slug": "seguro-social-por-que-algunos-beneficiarios-podrian-no-recibir-un-cheque-en-enero-de--a364f88a",
       "container": "17930686209303819",
-      "status": "pending",
-      "attempt_at": "2026-12-29T10:01:34.270647+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-29T10:01:35.691257+00:00",
       "template": "photo"
     }
   },
