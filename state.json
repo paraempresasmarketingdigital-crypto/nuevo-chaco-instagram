@@ -3369,9 +3369,11 @@
     "d600cc420f5b449caeab0042d18f90cf": {
       "slug": "tension-por-una-posible-invasion-a-cuba-ee-uu-restringio-los-vuelos-a-miami-y-reforzo-d600cc42",
       "container": "17930686179303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T10:01:22.903173+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17962061427281529",
+      "published_at": "2026-12-29T10:01:27.840489+00:00"
     }
   },
   "cargas_extraordinarias": {
