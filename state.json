@@ -3504,9 +3504,11 @@
     "9a9d40766d2b43a6b4eb0a565d5534c4": {
       "slug": "perdio-a-sus-padres-dejo-seis-frascos-con-flores-en-la-puerta-de-su-casa-y-termino-cr-9a9d4076",
       "container": "17930930799303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T19:28:32.229147+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17989077935903658",
+      "published_at": "2026-12-30T19:28:36.545072+00:00"
     }
   },
   "cargas_extraordinarias": {
