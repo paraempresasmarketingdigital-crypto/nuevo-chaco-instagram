@@ -3468,9 +3468,11 @@
     "93c0e018fa4345d7b999cab1d5d4a493": {
       "slug": "este-es-el-gobierno-mas-reformista-de-la-historia-que-busca-devolverle-el-poder-al-so-93c0e018",
       "container": "17930856627303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T11:49:13.050654+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18155680669563007",
+      "published_at": "2026-12-30T11:49:18.226141+00:00"
     }
   },
   "cargas_extraordinarias": {
