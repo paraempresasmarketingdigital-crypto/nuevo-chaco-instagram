@@ -3477,9 +3477,11 @@
     "b149412505904fe381beb337ef864826": {
       "slug": "contra-el-tren-fantasma-el-presidente-javier-milei-va-a-ganar-b1494125",
       "container": "17930856702303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T11:49:28.058633+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123737492041272",
+      "published_at": "2026-12-30T11:49:34.118917+00:00"
     }
   },
   "cargas_extraordinarias": {
