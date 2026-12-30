@@ -3486,9 +3486,11 @@
     "dbdb74b97e1c4841afa8227467986bab": {
       "slug": "la-inquebrantable-rebeldia-libertaria-de-clint-eastwood-dbdb74b9",
       "container": "17930856822303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T11:49:45.707728+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17977597047200018",
+      "published_at": "2026-12-30T11:49:50.497583+00:00"
     }
   },
   "cargas_extraordinarias": {
