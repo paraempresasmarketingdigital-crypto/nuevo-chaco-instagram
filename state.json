@@ -3450,9 +3450,11 @@
     "74088629452341eba6eb6275dace1ede": {
       "slug": "de-retiro-a-bolivia-la-extraordinaria-aventura-de-1931-que-impulso-el-turismo-en-el-n-74088629",
       "container": "17930807142303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T03:45:02.846736+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18131510083918156",
+      "published_at": "2026-12-30T03:45:11.748807+00:00"
     }
   },
   "cargas_extraordinarias": {
