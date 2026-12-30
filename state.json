@@ -3441,9 +3441,11 @@
     "2f471cf9425c422baaa95b943a3d4202": {
       "slug": "horoscopo-sagitario-de-hoy-27-de-diciembre-de-2026-las-predicciones-para-la-salud-el--2f471cf9",
       "container": "17930807079303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T03:44:46.958819+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18035155859865874",
+      "published_at": "2026-12-30T03:44:52.237563+00:00"
     }
   },
   "cargas_extraordinarias": {
