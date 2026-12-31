@@ -3576,9 +3576,11 @@
     "778a472792494302b8a7f83dfbb91946": {
       "slug": "dolor-en-mexico-murio-la-esposa-de-julian-quinones-goleador-de-la-seleccion-en-el-mun-778a4727",
       "container": "17931119508303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T15:45:07.583211+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17891599284626492",
+      "published_at": "2026-12-31T15:45:12.295406+00:00"
     }
   },
   "cargas_extraordinarias": {
