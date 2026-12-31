@@ -3585,9 +3585,11 @@
     "8614852b4bdb431e9717549017a97c9e": {
       "slug": "prefectura-detecto-un-barco-ruso-en-la-zona-economica-exclusiva-de-argentina-sospecha-8614852b",
       "container": "17931119547303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T15:45:21.758673+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124100606003109",
+      "published_at": "2026-12-31T15:45:26.530091+00:00"
     }
   },
   "cargas_extraordinarias": {
