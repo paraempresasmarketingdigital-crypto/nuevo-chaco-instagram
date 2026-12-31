@@ -3549,9 +3549,11 @@
     "9dbee0d659c64cd59123eef8ac20af60": {
       "slug": "la-inseguridad-en-la-provincia-de-buenos-aires-el-estado-fracaso-cuando-la-sociedad-d-9dbee0d6",
       "container": "17931021462303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T07:22:34.928036+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135813295885418",
+      "published_at": "2026-12-31T07:22:39.730642+00:00"
     }
   },
   "cargas_extraordinarias": {
