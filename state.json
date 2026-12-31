@@ -3522,9 +3522,11 @@
     "9cbbe6f61c514c448bb1aeda4bd3bc9b": {
       "slug": "puedes-perder-tu-pasaporte-estadounidense-por-una-deuda-con-el-irs-cuanto-debes-tener-9cbbe6f6",
       "container": "17930966718303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T00:40:31.926935+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124854535770421",
+      "published_at": "2026-12-31T00:40:36.457913+00:00"
     }
   },
   "cargas_extraordinarias": {
