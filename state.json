@@ -3558,9 +3558,11 @@
     "f3fd49d914274501aa024fe659b70847": {
       "slug": "algunas-consideraciones-sobre-el-ataque-de-estados-unidos-contra-la-dictadura-de-cuba-f3fd49d9",
       "container": "17931021489303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T07:22:50.588347+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18404511766163046",
+      "published_at": "2026-12-31T07:22:55.539500+00:00"
     }
   },
   "cargas_extraordinarias": {
