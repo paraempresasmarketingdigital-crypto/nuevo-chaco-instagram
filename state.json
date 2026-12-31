@@ -3594,9 +3594,11 @@
     "a3eb4a717eb6420a8a24a3ffff002067": {
       "slug": "judson-brewer-neurocientifico-de-la-universidad-de-brown-sobre-los-propositos-de-ano--a3eb4a71",
       "container": "17931119625303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T15:45:35.822893+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18107698760537315",
+      "published_at": "2026-12-31T15:45:40.371412+00:00"
     }
   },
   "cargas_extraordinarias": {
