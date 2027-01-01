@@ -3684,9 +3684,11 @@
     "42b07b3fc3724cbeae376ae139e63f5b": {
       "slug": "uscis-el-cambio-que-deben-revisar-los-cubanos-que-solicitan-residencia-o-presentan-pe-42b07b3f",
       "container": "17931413706303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T18:31:14.453090+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17931163392450715",
+      "published_at": "2027-01-01T18:31:20.073396+00:00"
     }
   },
   "cargas_extraordinarias": {
