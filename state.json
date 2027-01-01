@@ -3675,9 +3675,11 @@
     "39a6c3eeebcf4bb898f011cdfb237434": {
       "slug": "el-super-nino-paso-por-cordoba-una-impactante-granizada-tino-de-blanco-todo-el-centro-39a6c3ee",
       "container": "17931336684303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T10:17:16.865540+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17986009698140341",
+      "published_at": "2027-01-01T10:17:21.877963+00:00"
     }
   },
   "cargas_extraordinarias": {
