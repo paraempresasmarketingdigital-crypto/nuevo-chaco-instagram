@@ -3639,9 +3639,11 @@
     "7aa1e4aefb434b3487fe5e65e09726a5": {
       "slug": "horoscopo-de-hoy-martes-29-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el-d-7aa1e4ae",
       "container": "17931245388303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T02:43:59.286602+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18033079154926181",
+      "published_at": "2027-01-01T02:44:05.010796+00:00"
     }
   },
   "cargas_extraordinarias": {
