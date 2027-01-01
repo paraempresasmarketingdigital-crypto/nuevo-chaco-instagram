@@ -3648,9 +3648,11 @@
     "3fd90cbec96b496792418a3fb100a4f0": {
       "slug": "horoscopo-acuario-de-hoy-29-de-diciembre-de-2026-las-predicciones-para-la-salud-el-am-3fd90cbe",
       "container": "17931245427303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T02:44:13.729491+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17936961129162324",
+      "published_at": "2027-01-01T02:44:18.250144+00:00"
     }
   },
   "cargas_extraordinarias": {
