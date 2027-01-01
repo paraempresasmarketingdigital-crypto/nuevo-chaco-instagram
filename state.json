@@ -3666,9 +3666,11 @@
     "13c03e3eef9243c18a1adff5b0ed0a1d": {
       "slug": "favaloro-y-de-la-fuente-juntos-para-la-salud-y-el-bienestar-13c03e3e",
       "container": "17931336621303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T10:17:02.491881+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18202440625392905",
+      "published_at": "2027-01-01T10:17:06.993846+00:00"
     }
   },
   "cargas_extraordinarias": {
