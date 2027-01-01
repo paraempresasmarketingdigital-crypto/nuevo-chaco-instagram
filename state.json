@@ -3702,9 +3702,11 @@
     "9d2b42f6da5f449984fc7902c9871f7b": {
       "slug": "quiniela-de-cordoba-resultado-del-sorteo-de-la-nocturna-de-hoy-martes-29-de-diciembre-9d2b42f6",
       "container": "17931413922303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-01T18:31:45.545936+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17962834593308396",
+      "published_at": "2027-01-01T18:31:50.638727+00:00"
     }
   },
   "cargas_extraordinarias": {
