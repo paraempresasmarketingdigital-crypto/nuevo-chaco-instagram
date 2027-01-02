@@ -3720,9 +3720,11 @@
     "6db1c5e1886042cdac0908238208deda": {
       "slug": "medicaid-en-montana-como-funcionan-los-requisitos-laborales-que-el-estado-comenzo-a-a-6db1c5e1",
       "container": "17931446403303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T00:10:14.082600+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17874932358658971",
+      "published_at": "2027-01-02T00:10:19.250258+00:00"
     }
   },
   "cargas_extraordinarias": {
