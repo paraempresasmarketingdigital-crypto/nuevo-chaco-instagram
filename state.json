@@ -3729,9 +3729,11 @@
     "8e0f5857e71646dd9150d1df79b7699e": {
       "slug": "quiniela-nacional-resultado-del-sorteo-de-la-nocturna-de-hoy-martes-29-de-diciembre-8e0f5857",
       "container": "17931446445303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T00:10:31.087411+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18033572183701363",
+      "published_at": "2027-01-02T00:10:36.965885+00:00"
     }
   },
   "cargas_extraordinarias": {
