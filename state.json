@@ -3747,9 +3747,11 @@
     "65379333824740659447a73b133df86a": {
       "slug": "shravika-mittal-investigadora-de-georgia-tech-sobre-la-ia-quiero-un-sistema-que-fomen-65379333",
       "container": "17931483573303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T05:59:07.024216+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17974058193203363",
+      "published_at": "2027-01-02T05:59:12.541115+00:00"
     }
   },
   "cargas_extraordinarias": {
