@@ -3738,9 +3738,11 @@
     "baf7760b1feb424fae0a411629d29036": {
       "slug": "la-doctrina-monroe-llega-al-espacio-y-milei-profundiza-la-alianza-de-argentina-con-es-baf7760b",
       "container": "17931483546303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T05:58:53.168405+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18139541932793516",
+      "published_at": "2027-01-02T05:58:58.086135+00:00"
     }
   },
   "cargas_extraordinarias": {
