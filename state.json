@@ -3774,9 +3774,11 @@
     "49bf956d76e1463c8035a221c7b42aea": {
       "slug": "quiniela-nacional-resultado-del-sorteo-de-la-nocturna-de-hoy-miercoles-30-de-diciembr-49bf956d",
       "container": "17931543672303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T13:33:22.518859+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17918204901597260",
+      "published_at": "2027-01-02T13:33:28.203140+00:00"
     }
   },
   "cargas_extraordinarias": {
