@@ -3711,9 +3711,11 @@
     "28867de4e71347278c88981af4b36b3c": {
       "slug": "el-regimen-de-cuba-salio-a-arrestar-a-opositores-tras-el-ataque-de-estados-unidos-28867de4",
       "container": "17931446361303819",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T00:09:56.627125+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17898469638447588",
+      "published_at": "2027-01-02T00:10:02.484983+00:00"
     }
   },
   "cargas_extraordinarias": {
